@@ -3446,5 +3446,9 @@
     "https://rpmagicshop.com/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set",
     "https://rpmagicshop.com/products/fultons-november-playing-cards": "fultons november playing cards"
   },
-  "last_issue": "2026-11-25"
+  "last_issue": "2026-11-25",
+  "pending": {
+    "key": "pocket atm",
+    "date": "2026-11-28"
+  }
 }
