@@ -2957,7 +2957,8 @@
       "url": "https://www.tannens.com/products/pocket-atm",
       "image": "https://www.tannens.com/cdn/shop/files/pocket-atm-tannens_1200x1200.jpg?v=1795821474",
       "video": "https://www.youtube.com/watch?v=Wxit0z0_-L4",
-      "first_seen": "2026-11-28"
+      "first_seen": "2026-11-28",
+      "published": 53
     }
   },
   "urls": {
@@ -3446,9 +3447,5 @@
     "https://rpmagicshop.com/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set",
     "https://rpmagicshop.com/products/fultons-november-playing-cards": "fultons november playing cards"
   },
-  "last_issue": "2026-11-25",
-  "pending": {
-    "key": "pocket atm",
-    "date": "2026-11-28"
-  }
+  "last_issue": "2026-11-28"
 }
