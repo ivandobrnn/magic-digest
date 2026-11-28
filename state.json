@@ -2907,7 +2907,8 @@
       "url": "https://www.fabiolus-magic.de/products/crazy-washing-machine-by-george-iglesias-and-twister-magic",
       "image": "https://www.fabiolus-magic.de/cdn/shop/files/crazy-washingmachine.jpg?v=1795103897&width=2048",
       "video": "https://vimeo.com/1247726885",
-      "first_seen": "2026-11-27"
+      "first_seen": "2026-11-27",
+      "published": 59
     },
     "cups and balls set aluminum": {
       "title": "Cups and Balls Set Aluminum by Murphy's Magic",
@@ -3452,9 +3453,5 @@
     "https://rpmagicshop.com/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set",
     "https://rpmagicshop.com/products/fultons-november-playing-cards": "fultons november playing cards"
   },
-  "last_issue": "2026-11-28",
-  "pending": {
-    "key": "crazy washing machine",
-    "date": "2026-11-28"
-  }
+  "last_issue": "2026-11-28"
 }
