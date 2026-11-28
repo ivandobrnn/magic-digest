@@ -2831,7 +2831,8 @@
       "url": "https://www.52magic.com/Dragon-Three-Sided-Production-Box-p2194885.html",
       "image": "https://ssl.images-ssl-mars.com/29748/2026/11/11/1/5/15e60006b3fc45a9.png",
       "video": "https://ssl.images-ssl-mars.com/29748/2026/11/17/9/a/9a1124b98a0f1db1.mp4",
-      "first_seen": "2026-11-26"
+      "first_seen": "2026-11-26",
+      "published": 56
     },
     "the cooler 2 0": {
       "title": "The Cooler 2.0 by Christian Engblom",
@@ -3449,9 +3450,5 @@
     "https://rpmagicshop.com/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set",
     "https://rpmagicshop.com/products/fultons-november-playing-cards": "fultons november playing cards"
   },
-  "last_issue": "2026-11-28",
-  "pending": {
-    "key": "dragon three sided production box",
-    "date": "2026-11-28"
-  }
+  "last_issue": "2026-11-28"
 }
