@@ -2897,7 +2897,8 @@
       "url": "https://www.fabiolus-magic.de/products/magic-sponge-mr-dong-red-by-murphys-magic",
       "image": "https://www.fabiolus-magic.de/cdn/shop/files/mr-dong.jpg?v=1795105870&width=2048",
       "video": "https://vimeo.com/1247726882",
-      "first_seen": "2026-11-27"
+      "first_seen": "2026-11-27",
+      "published": 58
     },
     "crazy washing machine": {
       "title": "Crazy Washing Machine by George Iglesias and Twister Magic",
@@ -3451,9 +3452,5 @@
     "https://rpmagicshop.com/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set",
     "https://rpmagicshop.com/products/fultons-november-playing-cards": "fultons november playing cards"
   },
-  "last_issue": "2026-11-28",
-  "pending": {
-    "key": "magic sponge mr dong",
-    "date": "2026-11-28"
-  }
+  "last_issue": "2026-11-28"
 }
