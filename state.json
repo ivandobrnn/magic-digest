@@ -2949,6 +2949,15 @@
       "image": "https://baconmagic.shop/cdn/shop/files/preview_images/hqdefault_1f242c1c-24fd-4283-b09a-729ef470ad1a.jpg?v=1795418350",
       "video": "",
       "first_seen": "2026-11-27"
+    },
+    "pocket atm": {
+      "title": "Pocket ATM",
+      "category": "Карточные фокусы",
+      "source": "Tannen's",
+      "url": "https://www.tannens.com/products/pocket-atm",
+      "image": "https://www.tannens.com/cdn/shop/files/pocket-atm-tannens_1200x1200.jpg?v=1795821474",
+      "video": "https://www.youtube.com/watch?v=Wxit0z0_-L4",
+      "first_seen": "2026-11-28"
     }
   },
   "urls": {
@@ -3426,7 +3435,16 @@
     "https://magiccastle.com.sg/products/the-bat-by-alan-wong-takuya": "the bat",
     "https://magiccastle.com.sg/products/cookie-monster-by-bizzaro-and-presented-by-hanson-chien": "cookie monster",
     "https://magiccastle.com.sg/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set",
-    "https://magiccastle.com.sg/products/fultons-november-playing-cards": "fultons november playing cards"
+    "https://magiccastle.com.sg/products/fultons-november-playing-cards": "fultons november playing cards",
+    "https://www.tannens.com/products/pocket-atm": "pocket atm",
+    "https://www.tannens.com/products/transpa-vision": "transpa vision",
+    "https://www.tannens.com/products/chameleon-dice": "chameleon dice",
+    "https://www.tannens.com/products/coin-centric": "coin centric",
+    "https://rpmagicshop.com/products/dmc-acorns-v1": "dmc acorns v1",
+    "https://rpmagicshop.com/products/the-bat-by-alan-wong-takuya": "the bat",
+    "https://rpmagicshop.com/products/cookie-monster-by-bizzaro-and-presented-by-hanson-chien": "cookie monster",
+    "https://rpmagicshop.com/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set",
+    "https://rpmagicshop.com/products/fultons-november-playing-cards": "fultons november playing cards"
   },
   "last_issue": "2026-11-25"
 }
