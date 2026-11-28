@@ -2922,7 +2922,8 @@
       "url": "https://baconmagic.shop/products/ultra-prediction-canvas-by-hyde",
       "image": "https://baconmagic.shop/cdn/shop/files/preview_images/hqdefault_513a1024-aa88-4e70-a6ed-4594de853b72.jpg?v=1795591830",
       "video": "",
-      "first_seen": "2026-11-27"
+      "first_seen": "2026-11-27",
+      "published": 55
     },
     "stack trainer": {
       "title": "Stack Trainer by Hyde",
@@ -3448,9 +3449,5 @@
     "https://rpmagicshop.com/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set",
     "https://rpmagicshop.com/products/fultons-november-playing-cards": "fultons november playing cards"
   },
-  "last_issue": "2026-11-28",
-  "pending": {
-    "key": "ultra prediction canvas",
-    "date": "2026-11-28"
-  }
+  "last_issue": "2026-11-28"
 }
