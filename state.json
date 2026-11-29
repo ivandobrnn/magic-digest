@@ -2965,6 +2965,51 @@
       "video": "https://www.youtube.com/watch?v=Wxit0z0_-L4",
       "first_seen": "2026-11-28",
       "published": 53
+    },
+    "cookie monster bizzaro and presented": {
+      "title": "Cookie Monster | Bizzaro and Presented by Hanson Chien",
+      "category": "Close-up и реквизит",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/cookie-monster-bizzaro-and-presented-hanson-chien",
+      "image": "https://secret-magic-store.de/cdn/shop/files/81429-full.png?crop=center&height=1200&v=1795635346&width=1200",
+      "video": "",
+      "first_seen": "2026-11-29"
+    },
+    "ancient chinese water bowl 2 0 jt": {
+      "title": "Ancient Chinese Water Bowl 2.0 | JT",
+      "category": "Карточные фокусы",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/ancient-chinese-water-bowl-2-0-jt",
+      "image": "https://secret-magic-store.de/cdn/shop/files/80637-full.png?crop=center&height=1200&v=1795624517&width=1200",
+      "video": "",
+      "first_seen": "2026-11-29"
+    },
+    "magic christmas wreaths alan wong": {
+      "title": "Magic Christmas Wreaths | Alan Wong",
+      "category": "Сценические иллюзии",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/magic-christmas-wreaths-alan-wong",
+      "image": "https://secret-magic-store.de/cdn/shop/files/81539-full.png?crop=center&height=1200&v=1795620934&width=1200",
+      "video": "",
+      "first_seen": "2026-11-29"
+    },
+    "cell matrix chris philpott": {
+      "title": "Cell Matrix | Chris Philpott",
+      "category": "Close-up и реквизит",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/cell-matrix-chris-philpott",
+      "image": "https://secret-magic-store.de/cdn/shop/files/81258-full.png?crop=center&height=1200&v=1795620922&width=1200",
+      "video": "",
+      "first_seen": "2026-11-29"
+    },
+    "miracle wine bottles champagne model tcc magic": {
+      "title": "Miracle Wine Bottles Champagne Model | TCC Magic",
+      "category": "Close-up и реквизит",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/miracle-wine-bottles-champagne-model-tcc-magic",
+      "image": "https://secret-magic-store.de/cdn/shop/files/81008-full.png?crop=center&height=1200&v=1795556165&width=1200",
+      "video": "",
+      "first_seen": "2026-11-29"
     }
   },
   "urls": {
@@ -3451,7 +3496,17 @@
     "https://rpmagicshop.com/products/the-bat-by-alan-wong-takuya": "the bat",
     "https://rpmagicshop.com/products/cookie-monster-by-bizzaro-and-presented-by-hanson-chien": "cookie monster",
     "https://rpmagicshop.com/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set",
-    "https://rpmagicshop.com/products/fultons-november-playing-cards": "fultons november playing cards"
+    "https://rpmagicshop.com/products/fultons-november-playing-cards": "fultons november playing cards",
+    "https://secret-magic-store.de/products/cookie-monster-bizzaro-and-presented-hanson-chien": "cookie monster bizzaro and presented",
+    "https://secret-magic-store.de/products/ancient-chinese-water-bowl-2-0-jt": "ancient chinese water bowl 2 0 jt",
+    "https://secret-magic-store.de/products/magic-christmas-wreaths-alan-wong": "magic christmas wreaths alan wong",
+    "https://secret-magic-store.de/products/cell-matrix-chris-philpott": "cell matrix chris philpott",
+    "https://secret-magic-store.de/products/miracle-wine-bottles-champagne-model-tcc-magic": "miracle wine bottles champagne model tcc magic",
+    "https://shop.52kards.com/products/the-bat": "the bat",
+    "https://shop.52kards.com/products/thaumaturge": "thaumaturge",
+    "https://shop.52kards.com/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set",
+    "https://shop.52kards.com/products/cookie-monster": "cookie monster",
+    "https://shop.52kards.com/products/magic-christmas-wreaths": "magic christmas wreaths"
   },
   "last_issue": "2026-11-28"
 }
