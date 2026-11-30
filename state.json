@@ -3010,6 +3010,51 @@
       "image": "https://secret-magic-store.de/cdn/shop/files/81008-full.png?crop=center&height=1200&v=1795556165&width=1200",
       "video": "",
       "first_seen": "2026-11-29"
+    },
+    "one tenth of one percent of the complete works of terry lagerould": {
+      "title": "One Tenth of One Percent of The Complete Works of Terry LaGerould by Pete McCabe",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/one-tenth-of-one-percent-of-the-complete-works-of-terry-lagerould-by-pete-mccabe",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81311-full.png?v=1796065584",
+      "video": "https://vimeo.com/1251425136",
+      "first_seen": "2026-11-30"
+    },
+    "orbit v9 parallel edition playing cards": {
+      "title": "Orbit V9 Parallel Edition Playing Cards",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/orbit-v9-parallel-edition-playing-cards",
+      "image": "https://alakazam.co.uk/cdn/shop/files/73147-full.png?v=1796061987",
+      "video": "",
+      "first_seen": "2026-11-30"
+    },
+    "orbit v9 playing cards": {
+      "title": "Orbit V9 Playing Cards",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/orbit-v9-playing-cards",
+      "image": "https://alakazam.co.uk/cdn/shop/files/78909-full.png?v=1796061973",
+      "video": "",
+      "first_seen": "2026-11-30"
+    },
+    "master color prediction 2 0": {
+      "title": "Master Color Prediction 2.0 by Max Vellucci and Alan Wong (Standard/Mini)",
+      "category": "Ментализм",
+      "source": "52Magic",
+      "url": "https://www.52magic.com/Master-Color-Prediction-2-0-by-Max-Vellucci-and-Alan-Wong-Standard-Mini-p2184687.html",
+      "image": "https://ssl.images-ssl-mars.com/29748/2026/10/19/7/0/704c2def9a87bb48.jpg",
+      "video": "https://www.youtube.com/watch?v=iPjD4srFuS8",
+      "first_seen": "2026-11-30"
+    },
+    "color match taskmaster": {
+      "title": "COLOR MATCH TASKMASTER by Tony Anverdi",
+      "category": "Магические приложения",
+      "source": "52Magic",
+      "url": "https://www.52magic.com/COLOR-MATCH-TASKMASTER-by-Tony-Anverdi-p2187384.html",
+      "image": "https://ssl.images-ssl-mars.com/29748/2026/10/26/7/8/7808c1ec467221ba.png",
+      "video": "https://ssl.images-ssl-mars.com/29748/2026/10/26/8/9/8937c11a16bf91cb.mp4",
+      "first_seen": "2026-11-30"
     }
   },
   "urls": {
@@ -3506,7 +3551,19 @@
     "https://shop.52kards.com/products/thaumaturge": "thaumaturge",
     "https://shop.52kards.com/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set",
     "https://shop.52kards.com/products/cookie-monster": "cookie monster",
-    "https://shop.52kards.com/products/magic-christmas-wreaths": "magic christmas wreaths"
+    "https://shop.52kards.com/products/magic-christmas-wreaths": "magic christmas wreaths",
+    "https://alakazam.co.uk/products/one-tenth-of-one-percent-of-the-complete-works-of-terry-lagerould-by-pete-mccabe": "one tenth of one percent of the complete works of terry lagerould",
+    "https://alakazam.co.uk/products/orbit-v9-parallel-edition-playing-cards": "orbit v9 parallel edition playing cards",
+    "https://alakazam.co.uk/products/orbit-v9-playing-cards": "orbit v9 playing cards",
+    "https://magicshop.co.uk/products/one-tenth-of-one-percent-of-the-complete-works-of-terry-lagerould-by-pete-mccabe": "one tenth of one percent of the complete works of terry lagerould",
+    "https://magicshop.co.uk/products/orbit-v9-parallel-edition-playing-cards": "orbit v9 parallel edition playing cards",
+    "https://magicshop.co.uk/products/orbit-v9-playing-cards": "orbit v9 playing cards",
+    "https://www.52magic.com/Master-Color-Prediction-2-0-by-Max-Vellucci-and-Alan-Wong-Standard-Mini-p2184687.html": "master color prediction 2 0",
+    "https://www.52magic.com/COLOR-MATCH-TASKMASTER-by-Tony-Anverdi-p2187384.html": "color match taskmaster",
+    "https://alternateworldsmagic.com/products/dmc-acorns-v1": "dmc acorns v1",
+    "https://alternateworldsmagic.com/products/the-bat-by-alan-wong-takuya": "the bat",
+    "https://alternateworldsmagic.com/products/cookie-monster-by-bizzaro-and-presented-by-hanson-chien": "cookie monster",
+    "https://alternateworldsmagic.com/products/the-milk-casino-luxury-limited-collection-set": "the milk casino luxury limited collection set"
   },
   "last_issue": "2026-11-28"
 }
