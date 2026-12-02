@@ -3054,7 +3054,8 @@
       "url": "https://www.52magic.com/COLOR-MATCH-TASKMASTER-by-Tony-Anverdi-p2187384.html",
       "image": "https://ssl.images-ssl-mars.com/29748/2026/10/26/7/8/7808c1ec467221ba.png",
       "video": "https://ssl.images-ssl-mars.com/29748/2026/10/26/8/9/8937c11a16bf91cb.mp4",
-      "first_seen": "2026-11-30"
+      "first_seen": "2026-11-30",
+      "published": 65
     },
     "the oracle wand": {
       "title": "The Oracle Wand by Magic Class & TCC Magic",
@@ -3873,9 +3874,5 @@
     "https://stevensmagic.com/products/mind-trio-shady-mood-by-viki-gong-amor-magic": "mind trio shady mood",
     "https://stevensmagic.com/products/bicycle-disney-fantasia-playing-cards-by-uspcc": "bicycle disney fantasia playing cards"
   },
-  "last_issue": "2026-12-02",
-  "pending": {
-    "key": "color match taskmaster",
-    "date": "2026-12-02"
-  }
+  "last_issue": "2026-12-02"
 }
