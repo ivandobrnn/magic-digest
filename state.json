@@ -3210,7 +3210,8 @@
       "url": "https://alakazam.co.uk/products/magic-pocket-4-ring-to-egg-by-viki-gong-amor-magic",
       "image": "https://alakazam.co.uk/cdn/shop/files/81373-full.png?v=1796179772",
       "video": "https://vimeo.com/1251476404",
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "published": 64
     },
     "magic pocket 4 pistachio through glass": {
       "title": "Magic Pocket 4 Pistachio Through Glass by Viki Gong & AMOR MAGIC",
@@ -3872,9 +3873,5 @@
     "https://stevensmagic.com/products/mind-trio-shady-mood-by-viki-gong-amor-magic": "mind trio shady mood",
     "https://stevensmagic.com/products/bicycle-disney-fantasia-playing-cards-by-uspcc": "bicycle disney fantasia playing cards"
   },
-  "last_issue": "2026-12-02",
-  "pending": {
-    "key": "magic pocket 4 ring to egg",
-    "date": "2026-12-02"
-  }
+  "last_issue": "2026-12-02"
 }
