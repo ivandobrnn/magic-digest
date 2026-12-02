@@ -3128,7 +3128,8 @@
       "url": "https://alakazam.co.uk/products/bicycle-disney-fantasia-playing-cards-by-uspcc",
       "image": "https://alakazam.co.uk/cdn/shop/files/81565-full.png?v=1796169979",
       "video": "",
-      "first_seen": "2026-12-02"
+      "first_seen": "2026-12-02",
+      "published": 63
     },
     "bicycle penguin playing cards": {
       "title": "Bicycle Penguin Playing Cards by USPCC",
@@ -3871,9 +3872,5 @@
     "https://stevensmagic.com/products/mind-trio-shady-mood-by-viki-gong-amor-magic": "mind trio shady mood",
     "https://stevensmagic.com/products/bicycle-disney-fantasia-playing-cards-by-uspcc": "bicycle disney fantasia playing cards"
   },
-  "last_issue": "2026-12-02",
-  "pending": {
-    "key": "bicycle disney fantasia playing cards",
-    "date": "2026-12-02"
-  }
+  "last_issue": "2026-12-02"
 }
