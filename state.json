@@ -2370,7 +2370,7 @@
       "source": "J&B Magic",
       "url": "https://brickandmortarmagic.com/products/chroma-key-by-craig-petty",
       "image": "https://brickandmortarmagic.com/cdn/shop/files/28415a-6af6430fc77d7.png?v=1795203189&width=1200",
-      "video": "",
+      "video": "https://vimeo.com/1252160971",
       "first_seen": "2026-11-22"
     },
     "missing in action refill craig petty mandy roth": {
@@ -2916,7 +2916,7 @@
       "source": "Bacon Magic",
       "url": "https://baconmagic.shop/products/cups-and-balls-set-aluminum-by-murphys-magic",
       "image": "https://baconmagic.shop/cdn/shop/files/78369-full.png?v=1795696717",
-      "video": "",
+      "video": "https://vimeo.com/1252136182",
       "first_seen": "2026-11-27"
     },
     "ultra prediction canvas": {
@@ -3296,6 +3296,168 @@
       "video": "",
       "first_seen": "2026-12-02",
       "published": 67
+    },
+    "metamorphosis": {
+      "title": "Metamorphosis by Rubén Goñi",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/metamorphosis-by-ruben-goni",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81256-full.png?v=1796255218",
+      "video": "https://vimeo.com/1252210043",
+      "first_seen": "2026-12-03"
+    },
+    "hip hop nope": {
+      "title": "Hip Hop Nope by Joshua Kaufmann",
+      "category": "Сценические иллюзии",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/hip-hop-nope-by-joshua-kaufmann",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81252-full.png?v=1796253393",
+      "video": "",
+      "first_seen": "2026-12-03"
+    },
+    "hip hop classic": {
+      "title": "Hip Hop Classic by Joshua Kaufmann",
+      "category": "Сценические иллюзии",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/hip-hop-classic-by-joshua-kaufmann",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81253-full.png?v=1796253380",
+      "video": "",
+      "first_seen": "2026-12-03"
+    },
+    "ghost card": {
+      "title": "Ghost Card by Rubén Goñi",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/ghost-card-by-ruben-goni",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81257-full.png?v=1796242068",
+      "video": "https://vimeo.com/1252154906",
+      "first_seen": "2026-12-03"
+    },
+    "houdini s metamorphosis": {
+      "title": "Houdini's Metamorphosis (Red) by Joe Hernandez",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/houdinis-metamorphosis-red-by-joe-hernandez",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81552-full.png?v=1796282303",
+      "video": "https://vimeo.com/1252155613",
+      "first_seen": "2026-12-03"
+    },
+    "predicta": {
+      "title": "Predicta by Nicolás Guaman",
+      "category": "Ментализм",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/predicta-by-nicolas-guaman",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81505-full.png?v=1796240837",
+      "video": "https://vimeo.com/1252156252",
+      "first_seen": "2026-12-03"
+    },
+    "magnet 0 pro": {
+      "title": "Magnet-0 PRO by Henry Harrius & Armando C",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/magnet-0-pro-by-henry-harrius-armando-c",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81090-full.png?v=1796230005",
+      "video": "https://vimeo.com/1252105501",
+      "first_seen": "2026-12-03"
+    },
+    "combo cups and balls set aluminum": {
+      "title": "Combo Cups and Balls Set Aluminum by Murphy's Magic",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/combo-cups-and-balls-set-aluminum-by-murphys-magic",
+      "image": "https://alakazam.co.uk/cdn/shop/files/78376-full.png?v=1796226439",
+      "video": "https://vimeo.com/1252087170",
+      "first_seen": "2026-12-03"
+    },
+    "chop cup set aluminum": {
+      "title": "Chop Cup Set Aluminum by Murphy's Magic",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/chop-cup-set-aluminum-by-murphys-magic",
+      "image": "https://alakazam.co.uk/cdn/shop/files/78370-full.png?v=1796226422",
+      "video": "https://vimeo.com/1252086399",
+      "first_seen": "2026-12-03"
+    },
+    "fun size": {
+      "title": "Fun Size",
+      "category": "Карточные фокусы",
+      "source": "Tannen's",
+      "url": "https://www.tannens.com/products/fun-size",
+      "image": "https://www.tannens.com/cdn/shop/files/Fun_Size_1920_x_1920_1200x1200.webp?v=1796243968",
+      "video": "https://vimeo.com/1252161272",
+      "first_seen": "2026-12-03"
+    },
+    "bicycle classic christmas playing cards 2026 red seal edition": {
+      "title": "Bicycle Classic Christmas Playing Cards - 2026 Red Seal Edition",
+      "category": "Карточные фокусы",
+      "source": "Tannen's",
+      "url": "https://www.tannens.com/products/bicycle-classic-christmas-play",
+      "image": "https://www.tannens.com/cdn/shop/files/bicycle-classic-christmas-cards_1200x1200.jpg?v=1796219301",
+      "video": "",
+      "first_seen": "2026-12-03"
+    },
+    "gps rerouted": {
+      "title": "GPS Rerouted",
+      "category": "Ментализм",
+      "source": "Tannen's",
+      "url": "https://www.tannens.com/products/gps-rerouted",
+      "image": "https://www.tannens.com/cdn/shop/files/f94687_301651c806b54c259204436673281958_mv2_small.avif?v=1796244212",
+      "video": "",
+      "first_seen": "2026-12-03"
+    },
+    "impossible": {
+      "title": "Impossible! by Tim Trono (Magic Kit)",
+      "category": "Close-up и реквизит",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/impossible-by-tim-trono-magic-kit",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/25905a-67cf49ee68e70.png?v=1796247307&width=1200",
+      "video": "",
+      "first_seen": "2026-12-03"
+    },
+    "magic set secrets of the great magicians": {
+      "title": "Magic Set, Secrets of the Great Magicians",
+      "category": "Close-up и реквизит",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/magic-set-secrets-of-the-great-magicians",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/ro01270.jpg?v=1796246950&width=1200",
+      "video": "",
+      "first_seen": "2026-12-03"
+    },
+    "magic set mysteries of the master magicians": {
+      "title": "Magic Set, Mysteries of the Master Magicians",
+      "category": "Close-up и реквизит",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/magic-set-mysteries-of-the-master-magicians",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/ro01280.jpg?v=1796246864&width=1200",
+      "video": "",
+      "first_seen": "2026-12-03"
+    },
+    "fun with the science of magic kit": {
+      "title": "Fun with the Science of Magic Kit",
+      "category": "Close-up и реквизит",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/fun-with-the-science-of-magic-kit",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/fun-with-the-science-of-magic-kit-funinc.jpg?v=1796246638&width=1200",
+      "video": "",
+      "first_seen": "2026-12-03"
+    },
+    "ruby edition jewels of magic series": {
+      "title": "Ruby Edition - JEWELS of MAGIC Series",
+      "category": "Карточные фокусы",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/ruby-edition-jewels-of-magic-series-1",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/jewels-of-magic-product-photos-FINAL-ruby_403fae7b-9bfd-4413-8862-63a20e255671.jpg?v=1796246497&width=1200",
+      "video": "",
+      "first_seen": "2026-12-03"
+    },
+    "tricks": {
+      "title": "Tricks by David Ben (Expanded 2026 Edition)",
+      "category": "Обучающие материалы",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/tricks-by-david-ben-expanded-2026-edition",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/Tricks_1copy_1500x_b9d05542-215e-455c-b573-33f624abf7b3.jpg?v=1796234511&width=1200",
+      "video": "",
+      "first_seen": "2026-12-03"
     }
   },
   "urls": {
@@ -3874,7 +4036,56 @@
     "https://stevensmagic.com/products/mind-trio-sunny-read-by-viki-gong-amor-magic": "mind trio sunny read",
     "https://stevensmagic.com/products/mind-trio-starry-mood-by-viki-gong-amor-magic": "mind trio starry mood",
     "https://stevensmagic.com/products/mind-trio-shady-mood-by-viki-gong-amor-magic": "mind trio shady mood",
-    "https://stevensmagic.com/products/bicycle-disney-fantasia-playing-cards-by-uspcc": "bicycle disney fantasia playing cards"
+    "https://stevensmagic.com/products/bicycle-disney-fantasia-playing-cards-by-uspcc": "bicycle disney fantasia playing cards",
+    "https://alakazam.co.uk/products/metamorphosis-by-ruben-goni": "metamorphosis",
+    "https://alakazam.co.uk/products/hip-hop-nope-by-joshua-kaufmann": "hip hop nope",
+    "https://alakazam.co.uk/products/hip-hop-classic-by-joshua-kaufmann": "hip hop classic",
+    "https://alakazam.co.uk/products/ghost-card-by-ruben-goni": "ghost card",
+    "https://alakazam.co.uk/products/houdinis-metamorphosis-red-by-joe-hernandez": "houdini s metamorphosis",
+    "https://alakazam.co.uk/products/houdinis-metamorphosis-blue-by-joe-hernandez": "houdini s metamorphosis",
+    "https://alakazam.co.uk/products/predicta-by-nicolas-guaman": "predicta",
+    "https://alakazam.co.uk/products/cups-and-balls-set-aluminum-by-murphys-magic": "cups and balls set aluminum",
+    "https://alakazam.co.uk/products/stainless-steel-linking-rings-by-tcc-presents-silver": "stainless steel linking rings",
+    "https://alakazam.co.uk/products/stainless-steel-linking-rings-by-tcc-presents-black": "stainless steel linking rings",
+    "https://alakazam.co.uk/products/magnet-0-pro-by-henry-harrius-armando-c": "magnet 0 pro",
+    "https://alakazam.co.uk/products/combo-cups-and-balls-set-aluminum-by-murphys-magic": "combo cups and balls set aluminum",
+    "https://alakazam.co.uk/products/chop-cup-set-aluminum-by-murphys-magic": "chop cup set aluminum",
+    "https://alakazam.co.uk/products/blox-by-david-jonathan-1": "blox",
+    "https://www.tannens.com/products/fun-size": "fun size",
+    "https://www.tannens.com/products/chroma-key": "chroma key",
+    "https://www.tannens.com/products/bicycle-classic-christmas-play": "bicycle classic christmas playing cards 2026 red seal edition",
+    "https://www.tannens.com/products/gps-rerouted": "gps rerouted",
+    "https://magicshop.co.uk/products/metamorphosis-by-ruben-goni": "metamorphosis",
+    "https://magicshop.co.uk/products/hip-hop-nope-by-joshua-kaufmann": "hip hop nope",
+    "https://magicshop.co.uk/products/hip-hop-classic-by-joshua-kaufmann": "hip hop classic",
+    "https://magicshop.co.uk/products/ghost-card-by-ruben-goni": "ghost card",
+    "https://magicshop.co.uk/products/predicta-by-nicolas-guaman": "predicta",
+    "https://magicshop.co.uk/products/houdinis-metamorphosis-red-by-joe-hernandez": "houdini s metamorphosis",
+    "https://magicshop.co.uk/products/houdinis-metamorphosis-blue-by-joe-hernandez": "houdini s metamorphosis",
+    "https://magicshop.co.uk/products/cups-and-balls-set-aluminum-by-murphys-magic": "cups and balls set aluminum",
+    "https://magicshop.co.uk/products/stainless-steel-linking-rings-by-tcc-presents-silver": "stainless steel linking rings",
+    "https://magicshop.co.uk/products/stainless-steel-linking-rings-by-tcc-presents-black": "stainless steel linking rings",
+    "https://magicshop.co.uk/products/magnet-0-pro-by-henry-harrius-armando-c": "magnet 0 pro",
+    "https://magicshop.co.uk/products/combo-cups-and-balls-set-aluminum-by-murphys-magic": "combo cups and balls set aluminum",
+    "https://magicshop.co.uk/products/chop-cup-set-aluminum-by-murphys-magic": "chop cup set aluminum",
+    "https://brickandmortarmagic.com/products/impossible-by-tim-trono-magic-kit": "impossible",
+    "https://brickandmortarmagic.com/products/magic-set-secrets-of-the-great-magicians": "magic set secrets of the great magicians",
+    "https://brickandmortarmagic.com/products/magic-set-mysteries-of-the-master-magicians": "magic set mysteries of the master magicians",
+    "https://brickandmortarmagic.com/products/fun-with-the-science-of-magic-kit": "fun with the science of magic kit",
+    "https://brickandmortarmagic.com/products/ruby-edition-jewels-of-magic-series-1": "ruby edition jewels of magic series",
+    "https://brickandmortarmagic.com/products/tricks-by-david-ben-expanded-2026-edition": "tricks",
+    "https://brickandmortarmagic.com/products/combo-cups-and-balls-set-aluminum-by-murphys-magic": "combo cups and balls set aluminum",
+    "https://brickandmortarmagic.com/products/chop-cup-set-aluminum-by-murphys-magic": "chop cup set aluminum",
+    "https://brickandmortarmagic.com/products/mind-trio-sunny-read-by-viki-gong-amor-magic": "mind trio sunny read",
+    "https://brickandmortarmagic.com/products/mind-trio-starry-mood-by-viki-gong-amor-magic": "mind trio starry mood",
+    "https://brickandmortarmagic.com/products/mind-trio-shady-mood-by-viki-gong-amor-magic": "mind trio shady mood",
+    "https://brickandmortarmagic.com/products/melero-deck-by-ernesto-melero-tcc-magic": "melero deck",
+    "https://brickandmortarmagic.com/products/geometrical-mystery-by-pavel": "geometrical mystery",
+    "https://brickandmortarmagic.com/products/bicycle-unicorn-pink-playing-cards-by-uspcc": "bicycle unicorn pink playing cards",
+    "https://brickandmortarmagic.com/products/bicycle-penguin-playing-cards-by-uspcc": "bicycle penguin playing cards",
+    "https://brickandmortarmagic.com/products/bicycle-ozzy-osbourne-playing-cards-by-uspcc": "bicycle ozzy osbourne playing cards",
+    "https://brickandmortarmagic.com/products/bicycle-disney-fantasia-playing-cards-by-uspcc": "bicycle disney fantasia playing cards",
+    "https://brickandmortarmagic.com/products/hanukkah-box-of-magic-by-murphys-magic": "hanukkah box of magic"
   },
   "last_issue": "2026-12-02"
 }
