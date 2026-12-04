@@ -3458,6 +3458,87 @@
       "image": "https://brickandmortarmagic.com/cdn/shop/files/Tricks_1copy_1500x_b9d05542-215e-455c-b573-33f624abf7b3.jpg?v=1796234511&width=1200",
       "video": "",
       "first_seen": "2026-12-03"
+    },
+    "liaozhai walnut boxset playing cards": {
+      "title": "LiaoZhai Walnut Boxset Playing Cards by ARK",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/liaozhai-walnut-boxset-playing-cards-by-ark",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81439-full.png?v=1796337980",
+      "video": "",
+      "first_seen": "2026-12-04"
+    },
+    "volcano": {
+      "title": "Volcano by Michael CASTRALE BELA & Magic Dream",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/volcano-by-michael-castrale-bela-magic-dream",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81483-full.png?v=1796319982",
+      "video": "https://vimeo.com/1252467543",
+      "first_seen": "2026-12-04"
+    },
+    "unison": {
+      "title": "UNISON by Hyde Ren",
+      "category": "Ментализм",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/unison-by-hyde-ren",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81519-full.png?v=1796316427",
+      "video": "https://vimeo.com/1252448681",
+      "first_seen": "2026-12-04"
+    },
+    "portal": {
+      "title": "Portal (Red) by Mickael Chatelain",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/portal-red-by-mickael-chatelain",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81476-full.png?v=1796314035",
+      "video": "https://vimeo.com/1252432864",
+      "first_seen": "2026-12-04"
+    },
+    "impact": {
+      "title": "Impact by Rubén Goñi",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/impact-by-ruben-goni",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81218-full.png?v=1796313998",
+      "video": "https://vimeo.com/1252431222",
+      "first_seen": "2026-12-04"
+    },
+    "canvas deck": {
+      "title": "Canvas Deck by Jakey",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/canvas-deck-by-jakey",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81518-full.png?v=1796313976",
+      "video": "https://vimeo.com/1252432331",
+      "first_seen": "2026-12-04"
+    },
+    "pitata mememind": {
+      "title": "PITATA MemeMind",
+      "category": "Электроника и гаджеты",
+      "source": "PITATA Magic",
+      "url": "https://pitata.cn/products/pitata-mememind",
+      "image": "https://pitata.cn/cdn/shop/files/DSC00684_1200x675.jpg?v=1796198587",
+      "video": "https://www.youtube.com/watch?v=Pw5DH1TFZ7Y",
+      "first_seen": "2026-12-04"
+    },
+    "winner s dice": {
+      "title": "Winner's Dice by Secret Factory",
+      "category": "Close-up и реквизит",
+      "source": "Fabiolus Magic Store",
+      "url": "https://www.fabiolus-magic.de/products/winners-dice-by-secret-factory",
+      "image": "https://www.fabiolus-magic.de/cdn/shop/files/winners-dice-hd.jpg?v=1795815614&width=2048",
+      "video": "https://vimeo.com/1250724517",
+      "first_seen": "2026-12-04"
+    },
+    "dear mr fantasy": {
+      "title": "Dear Mr. Fantasy by John Bannon",
+      "category": "Close-up и реквизит",
+      "source": "Bacon Magic",
+      "url": "https://baconmagic.shop/products/dear-mr-fantasy-by-john-bannon",
+      "image": "https://baconmagic.shop/cdn/shop/files/DMF_1.jpg?v=1796202396",
+      "video": "",
+      "first_seen": "2026-12-04"
     }
   },
   "urls": {
@@ -4085,7 +4166,48 @@
     "https://brickandmortarmagic.com/products/bicycle-penguin-playing-cards-by-uspcc": "bicycle penguin playing cards",
     "https://brickandmortarmagic.com/products/bicycle-ozzy-osbourne-playing-cards-by-uspcc": "bicycle ozzy osbourne playing cards",
     "https://brickandmortarmagic.com/products/bicycle-disney-fantasia-playing-cards-by-uspcc": "bicycle disney fantasia playing cards",
-    "https://brickandmortarmagic.com/products/hanukkah-box-of-magic-by-murphys-magic": "hanukkah box of magic"
+    "https://brickandmortarmagic.com/products/hanukkah-box-of-magic-by-murphys-magic": "hanukkah box of magic",
+    "https://ellusionist.com/products/liquid-spectrum": "liquid spectrum",
+    "https://alakazam.co.uk/products/liaozhai-walnut-boxset-playing-cards-by-ark": "liaozhai walnut boxset playing cards",
+    "https://alakazam.co.uk/products/card-to-bell-by-ernesto-melero-tcc-magic": "card to bell",
+    "https://alakazam.co.uk/products/volcano-by-michael-castrale-bela-magic-dream": "volcano",
+    "https://alakazam.co.uk/products/unison-by-hyde-ren": "unison",
+    "https://alakazam.co.uk/products/portal-red-by-mickael-chatelain": "portal",
+    "https://alakazam.co.uk/products/portal-blue-by-mickael-chatelain": "portal",
+    "https://alakazam.co.uk/products/impact-by-ruben-goni": "impact",
+    "https://alakazam.co.uk/products/canvas-deck-by-jakey": "canvas deck",
+    "https://magicshop.co.uk/products/liaozhai-walnut-boxset-playing-cards-by-ark": "liaozhai walnut boxset playing cards",
+    "https://magicshop.co.uk/products/card-to-bell-by-ernesto-melero-tcc-magic": "card to bell",
+    "https://magicshop.co.uk/products/volcano-by-michael-castrale-bela-magic-dream": "volcano",
+    "https://magicshop.co.uk/products/unison-by-hyde-ren": "unison",
+    "https://magicshop.co.uk/products/portal-red-by-mickael-chatelain": "portal",
+    "https://magicshop.co.uk/products/portal-blue-by-mickael-chatelain": "portal",
+    "https://magicshop.co.uk/products/impact-by-ruben-goni": "impact",
+    "https://magicshop.co.uk/products/canvas-deck-by-jakey": "canvas deck",
+    "https://brickandmortarmagic.com/products/metamorphosis-by-ruben-goni": "metamorphosis",
+    "https://brickandmortarmagic.com/products/ghost-card-by-ruben-goni": "ghost card",
+    "https://brickandmortarmagic.com/products/predicta-by-nicolas-guaman": "predicta",
+    "https://brickandmortarmagic.com/products/portal-red-by-mickael-chatelain": "portal",
+    "https://brickandmortarmagic.com/products/portal-blue-by-mickael-chatelain": "portal",
+    "https://brickandmortarmagic.com/products/cups-and-balls-set-aluminum-by-murphys-magic": "cups and balls set aluminum",
+    "https://brickandmortarmagic.com/products/impact-by-ruben-goni": "impact",
+    "https://brickandmortarmagic.com/products/houdinis-metamorphosis-red-by-joe-hernandez": "houdini s metamorphosis",
+    "https://brickandmortarmagic.com/products/houdinis-metamorphosis-blue-by-joe-hernandez": "houdini s metamorphosis",
+    "https://brickandmortarmagic.com/products/hip-hop-nope-by-joshua-kaufmann": "hip hop nope",
+    "https://brickandmortarmagic.com/products/hip-hop-classic-by-joshua-kaufmann": "hip hop classic",
+    "https://brickandmortarmagic.com/products/canvas-deck-by-jakey": "canvas deck",
+    "https://pitata.cn/products/pitata-mememind": "pitata mememind",
+    "https://www.fabiolus-magic.de/products/winners-dice-by-secret-factory": "winner s dice",
+    "https://baconmagic.shop/products/volcano-by-michael-castrale-bela-magic-dream": "volcano",
+    "https://baconmagic.shop/products/combo-cups-and-balls-set-aluminum-by-murphys-magic": "combo cups and balls set aluminum",
+    "https://baconmagic.shop/products/chop-cup-set-aluminum-by-murphys-magic": "chop cup set aluminum",
+    "https://baconmagic.shop/products/dear-mr-fantasy-by-john-bannon": "dear mr fantasy",
+    "https://baconmagic.shop/products/tricks-by-david-ben": "tricks",
+    "https://magiccastle.com.sg/products/liaozhai-walnut-boxset-playing-cards-by-ark": "liaozhai walnut boxset playing cards",
+    "https://magiccastle.com.sg/products/card-to-bell-by-ernesto-melero-tcc-magic": "card to bell",
+    "https://magiccastle.com.sg/products/volcano-by-michael-castrale-bela-magic-dream": "volcano",
+    "https://magiccastle.com.sg/products/unison-by-hyde-ren": "unison",
+    "https://magiccastle.com.sg/products/portal-red-by-mickael-chatelain": "portal"
   },
   "last_issue": "2026-12-02"
 }
