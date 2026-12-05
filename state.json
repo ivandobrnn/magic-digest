@@ -3403,7 +3403,8 @@
       "url": "https://www.tannens.com/products/gps-rerouted",
       "image": "https://www.tannens.com/cdn/shop/files/f94687_301651c806b54c259204436673281958_mv2_small.avif?v=1796244212",
       "video": "",
-      "first_seen": "2026-12-03"
+      "first_seen": "2026-12-03",
+      "published": 73
     },
     "impossible": {
       "title": "Impossible! by Tim Trono (Magic Kit)",
@@ -4322,9 +4323,5 @@
     "https://rpmagicshop.com/products/super-scotch-and-soda-morgan-by-tango-magic": "super scotch and soda morgan",
     "https://rpmagicshop.com/products/dark-side-by-evgeny-gorlanov-alex-shishuk": "dark side"
   },
-  "last_issue": "2026-12-05",
-  "pending": {
-    "key": "gps rerouted",
-    "date": "2026-12-05"
-  }
+  "last_issue": "2026-12-05"
 }
