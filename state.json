@@ -3520,7 +3520,8 @@
       "url": "https://pitata.cn/products/pitata-mememind",
       "image": "https://pitata.cn/cdn/shop/files/DSC00684_1200x675.jpg?v=1796198587",
       "video": "https://www.youtube.com/watch?v=Pw5DH1TFZ7Y",
-      "first_seen": "2026-12-04"
+      "first_seen": "2026-12-04",
+      "published": 72
     },
     "winner s dice": {
       "title": "Winner's Dice by Secret Factory",
@@ -4321,9 +4322,5 @@
     "https://rpmagicshop.com/products/super-scotch-and-soda-morgan-by-tango-magic": "super scotch and soda morgan",
     "https://rpmagicshop.com/products/dark-side-by-evgeny-gorlanov-alex-shishuk": "dark side"
   },
-  "last_issue": "2026-12-05",
-  "pending": {
-    "key": "pitata mememind",
-    "date": "2026-12-05"
-  }
+  "last_issue": "2026-12-05"
 }
