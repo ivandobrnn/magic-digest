@@ -3580,7 +3580,8 @@
       "url": "https://alakazam.co.uk/products/super-scotch-and-soda-morgan-by-tango-magic",
       "image": "https://alakazam.co.uk/cdn/shop/files/81362-full.png?v=1796406405",
       "video": "https://vimeo.com/1252776280",
-      "first_seen": "2026-12-05"
+      "first_seen": "2026-12-05",
+      "published": 75
     },
     "grassland lullaby v1 yellow playing cards": {
       "title": "Grassland Lullaby V1 (Yellow) Playing cards",
@@ -4324,9 +4325,5 @@
     "https://rpmagicshop.com/products/super-scotch-and-soda-morgan-by-tango-magic": "super scotch and soda morgan",
     "https://rpmagicshop.com/products/dark-side-by-evgeny-gorlanov-alex-shishuk": "dark side"
   },
-  "last_issue": "2026-12-05",
-  "pending": {
-    "key": "super scotch and soda morgan",
-    "date": "2026-12-05"
-  }
+  "last_issue": "2026-12-05"
 }
