@@ -3547,7 +3547,8 @@
       "url": "https://alakazam.co.uk/products/passing-thoughts-by-lee-earle",
       "image": "https://alakazam.co.uk/cdn/shop/files/81509-full.png?v=1796420790",
       "video": "",
-      "first_seen": "2026-12-05"
+      "first_seen": "2026-12-05",
+      "published": 69
     },
     "world heritage terra playing cards": {
       "title": "World Heritage TERRA Playing Cards by 52 Musee",
@@ -4318,9 +4319,5 @@
     "https://rpmagicshop.com/products/super-scotch-and-soda-morgan-by-tango-magic": "super scotch and soda morgan",
     "https://rpmagicshop.com/products/dark-side-by-evgeny-gorlanov-alex-shishuk": "dark side"
   },
-  "last_issue": "2026-12-02",
-  "pending": {
-    "key": "passing thoughts",
-    "date": "2026-12-05"
-  }
+  "last_issue": "2026-12-05"
 }
