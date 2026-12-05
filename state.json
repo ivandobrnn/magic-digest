@@ -3557,7 +3557,8 @@
       "url": "https://alakazam.co.uk/products/world-heritage-terra-playing-cards-by-52-musee",
       "image": "https://alakazam.co.uk/cdn/shop/files/81433-full.png?v=1796418992",
       "video": "",
-      "first_seen": "2026-12-05"
+      "first_seen": "2026-12-05",
+      "published": 70
     },
     "silk 36 inch the end from magic": {
       "title": "Silk 36 inch The End from Magic by Gosh - Trick",
@@ -4319,9 +4320,5 @@
     "https://rpmagicshop.com/products/super-scotch-and-soda-morgan-by-tango-magic": "super scotch and soda morgan",
     "https://rpmagicshop.com/products/dark-side-by-evgeny-gorlanov-alex-shishuk": "dark side"
   },
-  "last_issue": "2026-12-05",
-  "pending": {
-    "key": "world heritage terra playing cards",
-    "date": "2026-12-05"
-  }
+  "last_issue": "2026-12-05"
 }
