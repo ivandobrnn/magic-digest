@@ -3539,6 +3539,87 @@
       "image": "https://baconmagic.shop/cdn/shop/files/DMF_1.jpg?v=1796202396",
       "video": "",
       "first_seen": "2026-12-04"
+    },
+    "passing thoughts": {
+      "title": "Passing Thoughts by Lee Earle",
+      "category": "Обучающие материалы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/passing-thoughts-by-lee-earle",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81509-full.png?v=1796420790",
+      "video": "",
+      "first_seen": "2026-12-05"
+    },
+    "world heritage terra playing cards": {
+      "title": "World Heritage TERRA Playing Cards by 52 Musee",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/world-heritage-terra-playing-cards-by-52-musee",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81433-full.png?v=1796418992",
+      "video": "",
+      "first_seen": "2026-12-05"
+    },
+    "silk 36 inch the end from magic": {
+      "title": "Silk 36 inch The End from Magic by Gosh - Trick",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/silk-36-inch-the-end-from-magic-by-gosh-trick",
+      "image": "https://alakazam.co.uk/cdn/shop/files/41358-full.png?v=1796458088",
+      "video": "",
+      "first_seen": "2026-12-05"
+    },
+    "super scotch and soda morgan": {
+      "title": "Super Scotch and Soda Morgan by Tango Magic",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/super-scotch-and-soda-morgan-by-tango-magic",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81362-full.png?v=1796406405",
+      "video": "https://vimeo.com/1252776280",
+      "first_seen": "2026-12-05"
+    },
+    "grassland lullaby v1 yellow playing cards": {
+      "title": "Grassland Lullaby V1 (Yellow) Playing cards",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/grassland-lullaby-v1-yellow-playing-cards",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81543-full.png?v=1796400399",
+      "video": "",
+      "first_seen": "2026-12-05"
+    },
+    "grassland lullaby v1 green playing cards": {
+      "title": "Grassland Lullaby V1 (Green) Playing cards",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/grassland-lullaby-v1-green-playing-cards",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81542-full.png?v=1796400383",
+      "video": "",
+      "first_seen": "2026-12-05"
+    },
+    "dark side": {
+      "title": "Dark Side by Evgeny Gorlanov & Alex Shishuk",
+      "category": "Обучающие материалы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/dark-side-by-evgeny-gorlanov-alex-shishuk",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81026-full.png?v=1796399203",
+      "video": "https://vimeo.com/1252743982",
+      "first_seen": "2026-12-05"
+    },
+    "jigsaw playing cards": {
+      "title": "Jigsaw Playing Cards",
+      "category": "Карточные фокусы",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/jigsaw-playing-cards",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81546-full.png?v=1796399184",
+      "video": "",
+      "first_seen": "2026-12-05"
+    },
+    "where houdini was wrong": {
+      "title": "Where Houdini Was Wrong",
+      "category": "Обучающие материалы",
+      "source": "Tannen's",
+      "url": "https://www.tannens.com/products/where-houdini-was-wrong",
+      "image": "https://www.tannens.com/cdn/shop/files/where-houdini-went-wrong-tannens_1200x1200.jpg?v=1796430957",
+      "video": "",
+      "first_seen": "2026-12-05"
     }
   },
   "urls": {
@@ -4207,7 +4288,35 @@
     "https://magiccastle.com.sg/products/card-to-bell-by-ernesto-melero-tcc-magic": "card to bell",
     "https://magiccastle.com.sg/products/volcano-by-michael-castrale-bela-magic-dream": "volcano",
     "https://magiccastle.com.sg/products/unison-by-hyde-ren": "unison",
-    "https://magiccastle.com.sg/products/portal-red-by-mickael-chatelain": "portal"
+    "https://magiccastle.com.sg/products/portal-red-by-mickael-chatelain": "portal",
+    "https://alakazam.co.uk/products/passing-thoughts-by-lee-earle": "passing thoughts",
+    "https://alakazam.co.uk/products/world-heritage-terra-playing-cards-by-52-musee": "world heritage terra playing cards",
+    "https://alakazam.co.uk/products/silk-36-inch-the-end-from-magic-by-gosh-trick": "silk 36 inch the end from magic",
+    "https://alakazam.co.uk/products/super-scotch-and-soda-morgan-by-tango-magic": "super scotch and soda morgan",
+    "https://alakazam.co.uk/products/grassland-lullaby-v1-yellow-playing-cards": "grassland lullaby v1 yellow playing cards",
+    "https://alakazam.co.uk/products/grassland-lullaby-v1-green-playing-cards": "grassland lullaby v1 green playing cards",
+    "https://alakazam.co.uk/products/dark-side-by-evgeny-gorlanov-alex-shishuk": "dark side",
+    "https://alakazam.co.uk/products/jigsaw-playing-cards": "jigsaw playing cards",
+    "https://www.tannens.com/products/where-houdini-was-wrong": "where houdini was wrong",
+    "https://magicshop.co.uk/products/passing-thoughts-by-lee-earle": "passing thoughts",
+    "https://magicshop.co.uk/products/world-heritage-terra-playing-cards-by-52-musee": "world heritage terra playing cards",
+    "https://magicshop.co.uk/products/silk-36-inch-the-end-from-magic-by-gosh-trick": "silk 36 inch the end from magic",
+    "https://magicshop.co.uk/products/super-scotch-and-soda-morgan-by-tango-magic": "super scotch and soda morgan",
+    "https://magicshop.co.uk/products/dark-side-by-evgeny-gorlanov-alex-shishuk": "dark side",
+    "https://magicshop.co.uk/products/jigsaw-playing-cards": "jigsaw playing cards",
+    "https://magicshop.co.uk/products/grassland-lullaby-v1-yellow-playing-cards": "grassland lullaby v1 yellow playing cards",
+    "https://magicshop.co.uk/products/grassland-lullaby-v1-green-playing-cards": "grassland lullaby v1 green playing cards",
+    "https://brickandmortarmagic.com/products/volcano-by-michael-castrale-bela-magic-dream": "volcano",
+    "https://brickandmortarmagic.com/products/dark-side-by-evgeny-gorlanov-alex-shishuk": "dark side",
+    "https://brickandmortarmagic.com/products/liaozhai-walnut-boxset-playing-cards-by-ark": "liaozhai walnut boxset playing cards",
+    "https://brickandmortarmagic.com/products/jigsaw-playing-cards": "jigsaw playing cards",
+    "https://brickandmortarmagic.com/products/grassland-lullaby-v1-yellow-playing-cards": "grassland lullaby v1 yellow playing cards",
+    "https://brickandmortarmagic.com/products/grassland-lullaby-v1-green-playing-cards": "grassland lullaby v1 green playing cards",
+    "https://rpmagicshop.com/products/passing-thoughts-by-lee-earle": "passing thoughts",
+    "https://rpmagicshop.com/products/world-heritage-terra-playing-cards-by-52-musee": "world heritage terra playing cards",
+    "https://rpmagicshop.com/products/silk-36-inch-the-end-from-magic-by-gosh-trick": "silk 36 inch the end from magic",
+    "https://rpmagicshop.com/products/super-scotch-and-soda-morgan-by-tango-magic": "super scotch and soda morgan",
+    "https://rpmagicshop.com/products/dark-side-by-evgeny-gorlanov-alex-shishuk": "dark side"
   },
   "last_issue": "2026-12-02"
 }
