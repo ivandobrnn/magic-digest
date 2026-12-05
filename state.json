@@ -3567,7 +3567,8 @@
       "url": "https://alakazam.co.uk/products/silk-36-inch-the-end-from-magic-by-gosh-trick",
       "image": "https://alakazam.co.uk/cdn/shop/files/41358-full.png?v=1796458088",
       "video": "",
-      "first_seen": "2026-12-05"
+      "first_seen": "2026-12-05",
+      "published": 71
     },
     "super scotch and soda morgan": {
       "title": "Super Scotch and Soda Morgan by Tango Magic",
@@ -4320,9 +4321,5 @@
     "https://rpmagicshop.com/products/super-scotch-and-soda-morgan-by-tango-magic": "super scotch and soda morgan",
     "https://rpmagicshop.com/products/dark-side-by-evgeny-gorlanov-alex-shishuk": "dark side"
   },
-  "last_issue": "2026-12-05",
-  "pending": {
-    "key": "silk 36 inch the end from magic",
-    "date": "2026-12-05"
-  }
+  "last_issue": "2026-12-05"
 }
