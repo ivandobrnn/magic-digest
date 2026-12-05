@@ -2991,7 +2991,8 @@
       "url": "https://secret-magic-store.de/products/magic-christmas-wreaths-alan-wong",
       "image": "https://secret-magic-store.de/cdn/shop/files/81539-full.png?crop=center&height=1200&v=1795620934&width=1200",
       "video": "",
-      "first_seen": "2026-11-29"
+      "first_seen": "2026-11-29",
+      "published": 74
     },
     "cell matrix chris philpott": {
       "title": "Cell Matrix | Chris Philpott",
@@ -4323,9 +4324,5 @@
     "https://rpmagicshop.com/products/super-scotch-and-soda-morgan-by-tango-magic": "super scotch and soda morgan",
     "https://rpmagicshop.com/products/dark-side-by-evgeny-gorlanov-alex-shishuk": "dark side"
   },
-  "last_issue": "2026-12-05",
-  "pending": {
-    "key": "magic christmas wreaths alan wong",
-    "date": "2026-12-05"
-  }
+  "last_issue": "2026-12-05"
 }
