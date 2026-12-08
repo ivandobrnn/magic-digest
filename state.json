@@ -3970,7 +3970,8 @@
       "url": "https://ellusionist.com/products/numerator",
       "image": "https://ellusionist.com/cdn/shop/files/numerator-thumbnail.jpg?v=1762459071&width=2048",
       "video": "https://vimeo.com/989670431",
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "published": 80
     },
     "lumen": {
       "title": "Lumen",
@@ -4846,9 +4847,5 @@
     "https://www.stevensmagic.global/products/liaozhai-standard-playing-cards-by-ark": "liaozhai standard playing cards",
     "https://www.stevensmagic.global/products/that-deaf-guy-paradise-edition-playing-cards": "that deaf guy paradise edition playing cards"
   },
-  "last_issue": "2026-12-08",
-  "pending": {
-    "key": "numerator",
-    "date": "2026-12-08"
-  }
+  "last_issue": "2026-12-08"
 }
