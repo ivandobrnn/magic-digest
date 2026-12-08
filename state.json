@@ -3932,7 +3932,8 @@
       "url": "https://ellusionist.com/products/warriors-playing-cards",
       "image": "https://ellusionist.com/cdn/shop/files/AO1I0214.png?v=1762458838&width=2048",
       "video": "",
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "published": 77
     },
     "essential madison collection": {
       "title": "Essential Madison Collection",
@@ -4843,9 +4844,5 @@
     "https://www.stevensmagic.global/products/liaozhai-standard-playing-cards-by-ark": "liaozhai standard playing cards",
     "https://www.stevensmagic.global/products/that-deaf-guy-paradise-edition-playing-cards": "that deaf guy paradise edition playing cards"
   },
-  "last_issue": "2026-12-05",
-  "pending": {
-    "key": "warrior playing cards",
-    "date": "2026-12-08"
-  }
+  "last_issue": "2026-12-08"
 }
