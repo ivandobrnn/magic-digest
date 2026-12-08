@@ -3960,7 +3960,8 @@
       "url": "https://ellusionist.com/products/deadline-by-yannick-barth",
       "image": "https://ellusionist.com/cdn/shop/files/9-deadline.jpg?v=1762459098&width=2048",
       "video": "https://vimeo.com/1006598171",
-      "first_seen": "2026-12-08"
+      "first_seen": "2026-12-08",
+      "published": 79
     },
     "numerator": {
       "title": "Numerator",
@@ -4845,9 +4846,5 @@
     "https://www.stevensmagic.global/products/liaozhai-standard-playing-cards-by-ark": "liaozhai standard playing cards",
     "https://www.stevensmagic.global/products/that-deaf-guy-paradise-edition-playing-cards": "that deaf guy paradise edition playing cards"
   },
-  "last_issue": "2026-12-08",
-  "pending": {
-    "key": "deadline",
-    "date": "2026-12-08"
-  }
+  "last_issue": "2026-12-08"
 }
