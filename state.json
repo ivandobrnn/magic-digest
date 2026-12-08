@@ -3897,7 +3897,8 @@
       "url": "https://alakazam.co.uk/products/spectra-pad-blank-by-eric-leclerc",
       "image": "https://alakazam.co.uk/cdn/shop/files/81317-full.png?v=1796662025",
       "video": "https://vimeo.com/1253335641",
-      "first_seen": "2026-12-07"
+      "first_seen": "2026-12-07",
+      "published": 82
     },
     "the artful mentalism of bob cassidy volume 1": {
       "title": "The Artful Mentalism of Bob Cassidy (Volume 1)",
@@ -4848,9 +4849,5 @@
     "https://www.stevensmagic.global/products/liaozhai-standard-playing-cards-by-ark": "liaozhai standard playing cards",
     "https://www.stevensmagic.global/products/that-deaf-guy-paradise-edition-playing-cards": "that deaf guy paradise edition playing cards"
   },
-  "last_issue": "2026-12-08",
-  "pending": {
-    "key": "spectra pad blank",
-    "date": "2026-12-08"
-  }
+  "last_issue": "2026-12-08"
 }
