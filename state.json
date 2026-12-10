@@ -4175,7 +4175,8 @@
       "url": "https://alakazam.co.uk/products/flash-sheets-4-8x9-sheets",
       "image": "https://alakazam.co.uk/cdn/shop/files/81481-full.png?v=1796924815",
       "video": "",
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "published": 90
     },
     "urban legends playing cards thailand edition": {
       "title": "Urban Legends Playing Cards - Thailand Edition",
@@ -5125,9 +5126,5 @@
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-thailand-edition": "urban legends playing cards thailand edition",
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-korea-edition": "urban legends playing cards korea edition"
   },
-  "last_issue": "2026-12-11",
-  "pending": {
-    "key": "flash sheets 4 8x9 sheets",
-    "date": "2026-12-11"
-  }
+  "last_issue": "2026-12-11"
 }
