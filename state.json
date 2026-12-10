@@ -4155,7 +4155,8 @@
       "url": "https://alakazam.co.uk/products/fultons-december-playing-cards",
       "image": "https://alakazam.co.uk/cdn/shop/files/81651-full.png?v=1796928382",
       "video": "",
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "published": 85
     },
     "kangaroo wallet": {
       "title": "Kangaroo Wallet by Hernan Maccagno",
@@ -5120,9 +5121,5 @@
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-thailand-edition": "urban legends playing cards thailand edition",
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-korea-edition": "urban legends playing cards korea edition"
   },
-  "last_issue": "2026-12-08",
-  "pending": {
-    "key": "fultons december playing cards",
-    "date": "2026-12-11"
-  }
+  "last_issue": "2026-12-11"
 }
