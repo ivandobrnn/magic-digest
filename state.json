@@ -4257,7 +4257,8 @@
       "url": "https://baconmagic.shop/products/ringja-by-nie-te-online-tutorial",
       "image": "https://baconmagic.shop/cdn/shop/files/preview_images/hqdefault_12250681-5181-4103-b750-80f04ec85ff0.jpg?v=1796810255",
       "video": "",
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "published": 88
     },
     "the artful mentalism of bob cassidy": {
       "title": "The Artful Mentalism of Bob Cassidy",
@@ -5123,9 +5124,5 @@
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-thailand-edition": "urban legends playing cards thailand edition",
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-korea-edition": "urban legends playing cards korea edition"
   },
-  "last_issue": "2026-12-11",
-  "pending": {
-    "key": "ringja",
-    "date": "2026-12-11"
-  }
+  "last_issue": "2026-12-11"
 }
