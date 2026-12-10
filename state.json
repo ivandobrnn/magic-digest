@@ -4165,7 +4165,8 @@
       "url": "https://alakazam.co.uk/products/kangaroo-wallet-by-hernan-maccagno",
       "image": "https://alakazam.co.uk/cdn/shop/files/80826-full.png?v=1796925993",
       "video": "https://vimeo.com/1254318648",
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "published": 89
     },
     "flash sheets 4 8x9 sheets": {
       "title": "Flash Sheets (4 8x9\" sheets)",
@@ -5124,9 +5125,5 @@
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-thailand-edition": "urban legends playing cards thailand edition",
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-korea-edition": "urban legends playing cards korea edition"
   },
-  "last_issue": "2026-12-11",
-  "pending": {
-    "key": "kangaroo wallet",
-    "date": "2026-12-11"
-  }
+  "last_issue": "2026-12-11"
 }
