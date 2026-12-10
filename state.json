@@ -4237,7 +4237,8 @@
       "url": "https://www.52magic.com/Teddy-s-Answer-by-J-C-Magic-p2109522.html",
       "image": "https://ssl.images-ssl-mars.com/29748/2025/12/26/2/1/214ddcf27b574d42.jpg",
       "video": "https://www.youtube.com/watch?v=BbwsD7HLaws",
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "published": 86
     },
     "iarvel watch second hand edition": {
       "title": "IARVEL Watch Second-hand Edition by IARVEL MAGIC",
@@ -5121,9 +5122,5 @@
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-thailand-edition": "urban legends playing cards thailand edition",
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-korea-edition": "urban legends playing cards korea edition"
   },
-  "last_issue": "2026-12-11",
-  "pending": {
-    "key": "teddy s answer",
-    "date": "2026-12-11"
-  }
+  "last_issue": "2026-12-11"
 }
