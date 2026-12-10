@@ -4128,7 +4128,8 @@
       "url": "https://www.52magic.com/Remote-Magic-Chest-p2179070.html",
       "image": "https://ssl.images-ssl-mars.com/29748/2026/10/08/3/7/372a8fd6b7c42334.jpg",
       "video": "https://ssl.images-ssl-mars.com/29748/2026/10/08/b/2/b21f514f508026dd.mp4",
-      "first_seen": "2026-12-10"
+      "first_seen": "2026-12-10",
+      "published": 91
     },
     "jumbo wooden drawer box 36cm 20cm 20cm": {
       "title": "Jumbo Wooden Drawer Box (36cm*20cm*20cm)",
@@ -5126,9 +5127,5 @@
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-thailand-edition": "urban legends playing cards thailand edition",
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-korea-edition": "urban legends playing cards korea edition"
   },
-  "last_issue": "2026-12-11",
-  "pending": {
-    "key": "remote magic chest",
-    "date": "2026-12-11"
-  }
+  "last_issue": "2026-12-11"
 }
