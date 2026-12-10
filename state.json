@@ -4247,7 +4247,8 @@
       "url": "https://www.iarvelmagic.com/products/iarvelwatchsecondhandedition",
       "image": "https://img-va.myshopline.com/image/store/1665279799887/IARVEL-Watch-Special-Edition-139.jpg?w=1600&h=1600",
       "video": "",
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "published": 87
     },
     "ringja": {
       "title": "Ringja by Nie Te - Online Tutorial",
@@ -5122,9 +5123,5 @@
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-thailand-edition": "urban legends playing cards thailand edition",
     "https://magiccastle.com.sg/products/urban-legends-playing-cards-korea-edition": "urban legends playing cards korea edition"
   },
-  "last_issue": "2026-12-11",
-  "pending": {
-    "key": "iarvel watch second hand edition",
-    "date": "2026-12-11"
-  }
+  "last_issue": "2026-12-11"
 }
