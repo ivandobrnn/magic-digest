@@ -4415,6 +4415,51 @@
       "image": "https://img-va.myshopline.com/image/store/1665279799887/IARVEL-Watch-Special-Edition-139.jpg?w=1600&h=1600",
       "video": "",
       "first_seen": "2026-12-12"
+    },
+    "esperience adrian vega rot": {
+      "title": "ESPerience | Adrian Vega (rot)",
+      "category": "Close-up и реквизит",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/esperience-adrian-vega-red",
+      "image": "https://secret-magic-store.de/cdn/shop/files/81268-full.png?crop=center&height=1200&v=1797006946&width=1200",
+      "video": "",
+      "first_seen": "2026-12-13"
+    },
+    "esperience adrian vega blanko": {
+      "title": "ESPerience | Adrian Vega (blanko)",
+      "category": "Close-up и реквизит",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/esperience-adrian-vega-blank",
+      "image": "https://secret-magic-store.de/cdn/shop/files/81269-full.png?crop=center&height=1200&v=1797006936&width=1200",
+      "video": "",
+      "first_seen": "2026-12-13"
+    },
+    "kangaroo wallet hernan maccagno": {
+      "title": "Kangaroo Wallet | Hernan Maccagno",
+      "category": "Ментализм",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/kangaroo-wallet-hernan-maccagno",
+      "image": "https://secret-magic-store.de/cdn/shop/files/80826-full.png?crop=center&height=1200&v=1796927769&width=1200",
+      "video": "",
+      "first_seen": "2026-12-13"
+    },
+    "bankable euro eric stevens": {
+      "title": "Bankable (Euro) | Eric Stevens",
+      "category": "Close-up и реквизит",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/bankable-euro-eric-stevens",
+      "image": "https://secret-magic-store.de/cdn/shop/files/81003-full.png?crop=center&height=1200&v=1796920530&width=1200",
+      "video": "",
+      "first_seen": "2026-12-13"
+    },
+    "strange curiosities": {
+      "title": "Strange Curiosities",
+      "category": "Карточные фокусы",
+      "source": "52Kards",
+      "url": "https://shop.52kards.com/products/strange-curiosities",
+      "image": "https://shop.52kards.com/cdn/shop/files/preview_images/81616-full.png?v=1797092104",
+      "video": "",
+      "first_seen": "2026-12-13"
     }
   },
   "urls": {
@@ -5309,7 +5354,20 @@
     "https://rpmagicshop.com/products/flash-cord-10-feet": "flash cord 10 feet",
     "https://rpmagicshop.com/products/strange-curiosities-playing-cards-by-december-boys": "strange curiosities playing cards",
     "https://rpmagicshop.com/products/timeless-2-0-white-edition-by-joao-miranda-magic": "timeless 2 0 white edition",
-    "https://rpmagicshop.com/products/timeless-2-0-black-edition-by-joao-miranda-magic": "timeless 2 0 black edition"
+    "https://rpmagicshop.com/products/timeless-2-0-black-edition-by-joao-miranda-magic": "timeless 2 0 black edition",
+    "https://brickandmortarmagic.com/products/flash-cotton-4g-bag": "flash cotton 4g bag",
+    "https://brickandmortarmagic.com/products/flash-cord-10-feet": "flash cord 10 feet",
+    "https://brickandmortarmagic.com/products/strange-curiosities-playing-cards-by-december-boys": "strange curiosities playing cards",
+    "https://secret-magic-store.de/products/esperience-adrian-vega-red": "esperience adrian vega rot",
+    "https://secret-magic-store.de/products/esperience-adrian-vega-blank": "esperience adrian vega blanko",
+    "https://secret-magic-store.de/products/kangaroo-wallet-hernan-maccagno": "kangaroo wallet hernan maccagno",
+    "https://secret-magic-store.de/products/miracle-wine-bottles-champagne-extra-sticker-labels": "miracle wine bottles champagne extra sticker labels",
+    "https://secret-magic-store.de/products/bankable-euro-eric-stevens": "bankable euro eric stevens",
+    "https://shop.52kards.com/products/timeless-2-0-white-edition": "timeless 2 0 white edition",
+    "https://shop.52kards.com/products/timeless-2-0-black-edition": "timeless 2 0 black edition",
+    "https://shop.52kards.com/products/flash-cotton-4g-bag": "flash cotton 4g bag",
+    "https://shop.52kards.com/products/flash-cord-10-feet": "flash cord 10 feet",
+    "https://shop.52kards.com/products/strange-curiosities": "strange curiosities"
   },
   "last_issue": "2026-12-11"
 }
