@@ -4414,7 +4414,8 @@
       "url": "https://www.iarvelmagic.com/products/iarvelwatchthreehandedition",
       "image": "https://img-va.myshopline.com/image/store/1665279799887/IARVEL-Watch-Special-Edition-139.jpg?w=1600&h=1600",
       "video": "",
-      "first_seen": "2026-12-12"
+      "first_seen": "2026-12-12",
+      "published": 96
     },
     "esperience adrian vega rot": {
       "title": "ESPerience | Adrian Vega (rot)",
@@ -5376,9 +5377,5 @@
     "https://alternateworldsmagic.com/products/flash-cord-10-feet": "flash cord 10 feet",
     "https://alternateworldsmagic.com/products/timeless-2-0-white-edition-by-joao-miranda-magic": "timeless 2 0 white edition"
   },
-  "last_issue": "2026-12-14",
-  "pending": {
-    "key": "iarvel watch three hand edition",
-    "date": "2026-12-14"
-  }
+  "last_issue": "2026-12-14"
 }
