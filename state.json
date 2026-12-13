@@ -4204,7 +4204,8 @@
       "url": "https://alakazam.co.uk/products/miracle-wine-bottles-champagne-extra-sticker-labels",
       "image": "https://alakazam.co.uk/cdn/shop/files/81369-full.png?v=1796921217",
       "video": "",
-      "first_seen": "2026-12-11"
+      "first_seen": "2026-12-11",
+      "published": 97
     },
     "bankable us dollar": {
       "title": "Bankable (US Dollar) by Eric Stevens",
@@ -5377,9 +5378,5 @@
     "https://alternateworldsmagic.com/products/flash-cord-10-feet": "flash cord 10 feet",
     "https://alternateworldsmagic.com/products/timeless-2-0-white-edition-by-joao-miranda-magic": "timeless 2 0 white edition"
   },
-  "last_issue": "2026-12-14",
-  "pending": {
-    "key": "miracle wine bottles champagne extra sticker labels",
-    "date": "2026-12-14"
-  }
+  "last_issue": "2026-12-14"
 }
