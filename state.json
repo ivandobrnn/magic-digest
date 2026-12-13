@@ -4436,7 +4436,8 @@
       "url": "https://secret-magic-store.de/products/esperience-adrian-vega-blank",
       "image": "https://secret-magic-store.de/cdn/shop/files/81269-full.png?crop=center&height=1200&v=1797006936&width=1200",
       "video": "",
-      "first_seen": "2026-12-13"
+      "first_seen": "2026-12-13",
+      "published": 99
     },
     "kangaroo wallet hernan maccagno": {
       "title": "Kangaroo Wallet | Hernan Maccagno",
@@ -5379,9 +5380,5 @@
     "https://alternateworldsmagic.com/products/flash-cord-10-feet": "flash cord 10 feet",
     "https://alternateworldsmagic.com/products/timeless-2-0-white-edition-by-joao-miranda-magic": "timeless 2 0 white edition"
   },
-  "last_issue": "2026-12-14",
-  "pending": {
-    "key": "esperience adrian vega blanko",
-    "date": "2026-12-14"
-  }
+  "last_issue": "2026-12-14"
 }
