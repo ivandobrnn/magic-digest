@@ -4442,7 +4442,8 @@
       "url": "https://secret-magic-store.de/products/kangaroo-wallet-hernan-maccagno",
       "image": "https://secret-magic-store.de/cdn/shop/files/80826-full.png?crop=center&height=1200&v=1796927769&width=1200",
       "video": "",
-      "first_seen": "2026-12-13"
+      "first_seen": "2026-12-13",
+      "published": 95
     },
     "bankable euro eric stevens": {
       "title": "Bankable (Euro) | Eric Stevens",
@@ -5375,9 +5376,5 @@
     "https://alternateworldsmagic.com/products/flash-cord-10-feet": "flash cord 10 feet",
     "https://alternateworldsmagic.com/products/timeless-2-0-white-edition-by-joao-miranda-magic": "timeless 2 0 white edition"
   },
-  "last_issue": "2026-12-14",
-  "pending": {
-    "key": "kangaroo wallet hernan maccagno",
-    "date": "2026-12-14"
-  }
+  "last_issue": "2026-12-14"
 }
