@@ -4467,6 +4467,87 @@
       "video": "",
       "first_seen": "2026-12-13",
       "published": 94
+    },
+    "thought warp deck": {
+      "title": "Thought Warp Deck by Cameron Leo & TCC Magic",
+      "category": "Карточные фокусы",
+      "source": "TCC Magic",
+      "url": "https://tccmagic.com/products/thought-warp-deck-by-cameron-leo-tcc-magic",
+      "image": "https://tccmagic.com/cdn/shop/files/DSC01984_1200x1200.png?v=1796379602",
+      "video": "https://www.youtube.com/watch?v=PgwJRa7mzGY",
+      "first_seen": "2026-12-15"
+    },
+    "iarvel pen": {
+      "title": "IARVEL Pen",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/iarvel-pen",
+      "image": "https://alakazam.co.uk/cdn/shop/files/79945-full.png?v=1797291990",
+      "video": "",
+      "first_seen": "2026-12-15"
+    },
+    "bottle infinity": {
+      "title": "Bottle Infinity by Urbain, Mickael Chatelain & Gentlemen's Magic",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/bottle-infinity-by-urbain-mickael-chatelain-gentlemens-magic",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81615-full.png?v=1797290187",
+      "video": "https://vimeo.com/1255335175",
+      "first_seen": "2026-12-15"
+    },
+    "fire change bag": {
+      "title": "Fire Change Bag by Mr. Magic",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/fire-change-bag-by-mr-magic",
+      "image": "https://alakazam.co.uk/cdn/shop/files/80800-full.png?v=1797288392",
+      "video": "https://vimeo.com/1255323810",
+      "first_seen": "2026-12-15"
+    },
+    "ball to cube tunnel": {
+      "title": "Ball to Cube Tunnel by Mr. Magic",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/ball-to-cube-tunnel-by-mr-magic",
+      "image": "https://alakazam.co.uk/cdn/shop/files/80799-full.png?v=1797288377",
+      "video": "https://vimeo.com/1255323306",
+      "first_seen": "2026-12-15"
+    },
+    "ez force": {
+      "title": "EZ-Force by Matthew Wright",
+      "category": "Магические приложения",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/ez-force-by-matthew-wright",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81474-full.png?v=1797278777",
+      "video": "https://vimeo.com/1255284654",
+      "first_seen": "2026-12-15"
+    },
+    "ball and tube mystery": {
+      "title": "BALL AND TUBE MYSTERY by Murphy's Magic",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/ball-and-tube-mystery-by-murphys-magic",
+      "image": "https://alakazam.co.uk/cdn/shop/files/80578-full.png?v=1797263177",
+      "video": "https://vimeo.com/1255215440",
+      "first_seen": "2026-12-15"
+    },
+    "guilty": {
+      "title": "Guilty! by Nicolás Guaman",
+      "category": "Сценические иллюзии",
+      "source": "52Magic",
+      "url": "https://www.52magic.com/Guilty-by-Nicol%C3%A1s-Guaman-p2202012.html",
+      "image": "https://ssl.images-ssl-mars.com/29748/2026/12/07/6/d/6d83022f634c4e09.png",
+      "video": "https://ssl.images-ssl-mars.com/29748/2026/12/07/e/0/e00271f0fd950128.mp4",
+      "first_seen": "2026-12-15"
+    },
+    "black hole": {
+      "title": "Black Hole",
+      "category": "Карточные фокусы",
+      "source": "The Online Magic Store",
+      "url": "https://theonlinemagicstore.com/products/black-hole-by-ph",
+      "image": "https://theonlinemagicstore.com/cdn/shop/files/PHBLACKHOLE-002.jpg?v=1796878100&width=1200",
+      "video": "",
+      "first_seen": "2026-12-15"
     }
   },
   "urls": {
@@ -5378,7 +5459,34 @@
     "https://alternateworldsmagic.com/products/flash-cotton-4g-bag": "flash cotton 4g bag",
     "https://alternateworldsmagic.com/products/strange-curiosities-playing-cards-by-december-boys": "strange curiosities playing cards",
     "https://alternateworldsmagic.com/products/flash-cord-10-feet": "flash cord 10 feet",
-    "https://alternateworldsmagic.com/products/timeless-2-0-white-edition-by-joao-miranda-magic": "timeless 2 0 white edition"
+    "https://alternateworldsmagic.com/products/timeless-2-0-white-edition-by-joao-miranda-magic": "timeless 2 0 white edition",
+    "https://tccmagic.com/products/thought-warp-deck-by-cameron-leo-tcc-magic": "thought warp deck",
+    "https://alakazam.co.uk/products/wormhole-nail-by-classicho": "wormhole nail",
+    "https://alakazam.co.uk/products/mini-fusion-folio-by-terry-chou-tcc-magic": "mini fusion folio",
+    "https://alakazam.co.uk/products/iarvel-pen": "iarvel pen",
+    "https://alakazam.co.uk/products/bottle-infinity-by-urbain-mickael-chatelain-gentlemens-magic": "bottle infinity",
+    "https://alakazam.co.uk/products/fire-change-bag-by-mr-magic": "fire change bag",
+    "https://alakazam.co.uk/products/ball-to-cube-tunnel-by-mr-magic": "ball to cube tunnel",
+    "https://alakazam.co.uk/products/ez-force-by-matthew-wright": "ez force",
+    "https://alakazam.co.uk/products/ball-and-tube-mystery-by-murphys-magic": "ball and tube mystery",
+    "https://magicshop.co.uk/products/wormhole-nail-by-classicho": "wormhole nail",
+    "https://magicshop.co.uk/products/iarvel-pen": "iarvel pen",
+    "https://magicshop.co.uk/products/mini-fusion-folio-by-terry-chou-tcc-magic": "mini fusion folio",
+    "https://magicshop.co.uk/products/bottle-infinity-by-urbain-mickael-chatelain-gentlemens-magic": "bottle infinity",
+    "https://magicshop.co.uk/products/fire-change-bag-by-mr-magic": "fire change bag",
+    "https://magicshop.co.uk/products/ball-to-cube-tunnel-by-mr-magic": "ball to cube tunnel",
+    "https://magicshop.co.uk/products/ez-force-by-matthew-wright": "ez force",
+    "https://magicshop.co.uk/products/ball-and-tube-mystery-by-murphys-magic": "ball and tube mystery",
+    "https://brickandmortarmagic.com/products/ball-and-tube-mystery-by-murphys-magic": "ball and tube mystery",
+    "https://www.52magic.com/Guilty-by-Nicol%C3%A1s-Guaman-p2202012.html": "guilty",
+    "https://theonlinemagicstore.com/products/black-hole-by-ph": "black hole",
+    "https://theonlinemagicstore.com/products/okito-cookie": "okito cookie",
+    "https://theonlinemagicstore.com/products/fusion-chromacard": "fusion chromacard",
+    "https://www.stevensmagic.global/products/wormhole-nail-by-classicho": "wormhole nail",
+    "https://www.stevensmagic.global/products/iarvel-pen": "iarvel pen",
+    "https://www.stevensmagic.global/products/mini-fusion-folio-by-terry-chou-tcc-magic": "mini fusion folio",
+    "https://www.stevensmagic.global/products/bottle-infinity-by-urbain-mickael-chatelain-gentlemens-magic": "bottle infinity",
+    "https://www.stevensmagic.global/products/fire-change-bag-by-mr-magic": "fire change bag"
   },
   "last_issue": "2026-12-14"
 }
