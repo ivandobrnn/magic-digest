@@ -5178,7 +5178,8 @@
       "url": "https://magicshop.co.uk/products/weiss-schwarz-forbidden-door-trial-deck-2-njpw",
       "image": "https://magicshop.co.uk/cdn/shop/files/weiss-schwarz-forbidden-door-trial-deck-2-njpw_1200x1200.png?v=1797442109",
       "video": "",
-      "first_seen": "2026-12-17"
+      "first_seen": "2026-12-17",
+      "published": 102
     },
     "weiss schwarz forbidden door aew x njpw booster box": {
       "title": "Weiss Schwarz : Forbidden Door (AEW x NJPW) Booster Box",
@@ -6409,9 +6410,5 @@
     "https://brickandmortarmagic.com/products/bubball-by-colin-tcc-magic": "bubball",
     "https://brickandmortarmagic.com/products/magic-as-i-see-it-by-joshua-jay": "magic as i see it"
   },
-  "last_issue": "2026-12-17",
-  "pending": {
-    "key": "weiss schwarz forbidden door trial deck 2 njpw",
-    "date": "2026-12-17"
-  }
+  "last_issue": "2026-12-17"
 }
