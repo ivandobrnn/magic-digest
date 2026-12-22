@@ -5360,7 +5360,8 @@
       "url": "https://ellusionist.com/products/ultimate-card-to-box",
       "image": "https://ellusionist.com/cdn/shop/files/DSCF4659.jpg?v=1762458756&width=2048",
       "video": "https://vimeo.com/919713150",
-      "first_seen": "2026-12-22"
+      "first_seen": "2026-12-22",
+      "published": 104
     },
     "the mentalism chronicles vol 2": {
       "title": "The Mentalism Chronicles Vol. 2",
@@ -7065,9 +7066,5 @@
     "https://www.stevensmagic.global/products/blackbox-magic-creations-presents-mental-voice-2-ios-by-umesh": "blackbox magic creations presents mental voice 2 ios",
     "https://www.stevensmagic.global/products/coke-to-chips-by-ms-magic-dream-factory": "coke to chips"
   },
-  "last_issue": "2026-12-22",
-  "pending": {
-    "key": "the ultimate card to box",
-    "date": "2026-12-22"
-  }
+  "last_issue": "2026-12-22"
 }
