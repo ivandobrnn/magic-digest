@@ -5614,7 +5614,8 @@
       "url": "https://brickandmortarmagic.com/products/harry-potter-self-coloring-book-by-theory11",
       "image": "https://brickandmortarmagic.com/cdn/shop/files/80095-full.png?v=1771517440&width=1200",
       "video": "",
-      "first_seen": "2026-12-22"
+      "first_seen": "2026-12-22",
+      "published": 106
     },
     "self working card tricks": {
       "title": "Self Working Card Tricks by Karl Fulves",
@@ -7067,9 +7068,5 @@
     "https://www.stevensmagic.global/products/blackbox-magic-creations-presents-mental-voice-2-ios-by-umesh": "blackbox magic creations presents mental voice 2 ios",
     "https://www.stevensmagic.global/products/coke-to-chips-by-ms-magic-dream-factory": "coke to chips"
   },
-  "last_issue": "2026-12-22",
-  "pending": {
-    "key": "harry potter self coloring book",
-    "date": "2026-12-22"
-  }
+  "last_issue": "2026-12-22"
 }
