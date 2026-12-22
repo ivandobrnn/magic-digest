@@ -5133,7 +5133,8 @@
       "url": "https://alakazam.co.uk/products/okito-box-one-dollar-version-5-replica-morgan-coins-by-bacon-magic",
       "image": "https://alakazam.co.uk/cdn/shop/files/81628-full.png?v=1797450444",
       "video": "https://vimeo.com/1255946049",
-      "first_seen": "2026-12-17"
+      "first_seen": "2026-12-17",
+      "published": 109
     },
     "dice bomb plus": {
       "title": "Dice Bomb - Plus by Vincenzo Di Fatta",
@@ -7070,9 +7071,5 @@
     "https://www.stevensmagic.global/products/blackbox-magic-creations-presents-mental-voice-2-ios-by-umesh": "blackbox magic creations presents mental voice 2 ios",
     "https://www.stevensmagic.global/products/coke-to-chips-by-ms-magic-dream-factory": "coke to chips"
   },
-  "last_issue": "2026-12-22",
-  "pending": {
-    "key": "okito box one dollar version 5 replica morgan coins",
-    "date": "2026-12-22"
-  }
+  "last_issue": "2026-12-22"
 }
