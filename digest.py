@@ -322,6 +322,10 @@ def save(state, push):
             subprocess.run(command, check=True, cwd=STATE.parent)
 
 
+class TelegramResponseUnknown(SystemExit):
+    """Telegram may have accepted a request, but did not return a usable reply."""
+
+
 def telegram(method, payload):
     token = os.environ.get("TELEGRAM_BOT_TOKEN")
     chat = os.environ.get("TELEGRAM_CHAT_ID")
@@ -334,8 +338,12 @@ def telegram(method, payload):
         )
         body = response.json()
     except (requests.RequestException, ValueError):
-        raise SystemExit("Ответ Telegram не получен. Проверьте канал перед повтором.") from None
+        raise TelegramResponseUnknown("Ответ Telegram не получен.") from None
+    if not isinstance(body, dict):
+        raise TelegramResponseUnknown("Некорректный ответ Telegram.")
     if body.get("ok") is True:
+        if "result" not in body:
+            raise TelegramResponseUnknown("Telegram не вернул результат.")
         return body["result"], 0
     code = body.get("error_code", response.status_code)
     if code == 429:
@@ -401,12 +409,36 @@ def requested_check():
 
 
 def update_button(message_id, status):
-    _, code = telegram("editMessageText", {
-        "message_id": message_id, "text": CHECK_TEXT + "\n" + status,
-        "reply_markup": CHECK_KEYBOARD,
-    })
+    try:
+        _, code = telegram("editMessageText", {
+            "message_id": message_id, "text": CHECK_TEXT + "\n" + status,
+            "reply_markup": CHECK_KEYBOARD,
+        })
+    except TelegramResponseUnknown:
+        print("Telegram не подтвердил обновление кнопки; сбор продолжается.", flush=True)
+        return
     if code:
         print(f"Telegram не обновил статус кнопки: код {code}")
+
+
+def record_uncertain(state, pending, reason):
+    """Do not retry an ambiguous send; keep the exact item and date for audit."""
+    key = pending["key"]
+    if not state["items"].get(key, {}).get("published"):
+        state.setdefault("uncertain_deliveries", {})[key] = {
+            "date": pending["date"], "reason": reason,
+        }
+    print(f"Пропуск спорной карточки: {key} ({reason})", flush=True)
+
+
+def resume_pending(state, push):
+    pending = state.get("pending")
+    if pending is None:
+        return 0
+    record_uncertain(state, pending, "interrupted")
+    del state["pending"]
+    save(state, push)
+    return 1
 
 
 def main():
@@ -459,15 +491,18 @@ def main():
         raise SystemExit("Режим публикации запускайте через GitHub Actions.")
     state = json.loads(STATE.read_text(encoding="utf-8"))
     today = datetime.now(timezone(timedelta(hours=3))).date()
-    if mode != "preview" and state.get("pending"):
-        raise SystemExit("Предыдущая отправка требует сверки. См. README и pending в state.json.")
+    recovered = resume_pending(state, push) if mode != "preview" else 0
     if button_message:
         update_button(button_message, "Проверяю источники…")
     collect(state, today)
     items = state["items"]
     candidates = [
         key for key, item in items.items()
-        if not item.get("published") and date.fromisoformat(item["first_seen"]) >= today - timedelta(days=7)
+        if not item.get("published")
+        and key not in state.get("uncertain_deliveries", {})
+        and key != (state.get("pending") or {}).get("key")
+        and item.get("rejected_on") != today.isoformat()
+        and date.fromisoformat(item["first_seen"]) >= today - timedelta(days=7)
     ]
     # Prefer newer discovery days, then alternate categories within the issue.
     candidates.sort(key=lambda key: items[key]["first_seen"], reverse=True)
@@ -490,30 +525,69 @@ def main():
     last = state.get("last_issue")
     if mode == "schedule" and last and (today - date.fromisoformat(last)).days < 3:
         return
+    published = 0
+    uncertain = recovered
+    rejected = 0
+    consecutive_uncertain = 0
+    stopped = None
     for key in selection:
         if not os.environ.get("TELEGRAM_BOT_TOKEN") or not os.environ.get("TELEGRAM_CHAT_ID"):
             raise SystemExit("Добавьте секреты Telegram в настройках GitHub.")
         state["pending"] = {"key": key, "date": today.isoformat()}
         save(state, push)
-        result, code = publish_item(items[key], today)
-        if result:
+        try:
+            result, code = publish_item(items[key], today)
+        except TelegramResponseUnknown:
+            result, code = None, "no_reply"
+        if isinstance(result, dict) and isinstance(result.get("message_id"), int):
             items[key]["published"] = result["message_id"]
+            items[key].pop("rejected_on", None)
             state["last_issue"] = today.isoformat()
-        elif code not in {400, 401, 403, 404, 429}:
-            raise SystemExit(f"Неопределённый результат Telegram: код {code}. Проверьте канал.")
+            published += 1
+            consecutive_uncertain = 0
+        elif code in {400, 401, 403, 404, 429}:
+            consecutive_uncertain = 0
+            rejected += 1
+            if code == 400:
+                # A refused card cannot be a duplicate and can be tried on a later day.
+                items[key]["rejected_on"] = today.isoformat()
+            else:
+                # These errors affect the bot/channel or its rate limit, not just one card.
+                stopped = f"Telegram отклонил отправку: код {code}"
+            print(f"Telegram отклонил карточку {key}: код {code}", flush=True)
+        else:
+            record_uncertain(state, state["pending"], str(code))
+            uncertain += 1
+            consecutive_uncertain += 1
+            if consecutive_uncertain >= 2:
+                # An outage is likely. Don't sacrifice every fresh card in this run.
+                # The next automatic or manual check starts normally.
+                stopped = "Telegram дважды подряд не подтвердил отправку; следующий запуск продолжит работу."
         del state["pending"]
         save(state, push)
-        if not result:
-            raise SystemExit(f"Telegram отклонил публикацию: код {code}")
+        if stopped:
+            break
         time.sleep(1.2)
-    if selection:
-        _, code = telegram("sendMessage", {"text": f"📅 {today:%d.%m.%Y}\nНа этом пока всё."})
-        if code:
-            print(f"Telegram отклонил завершающее сообщение: код {code}", flush=True)
+    if published:
+        try:
+            _, code = telegram("sendMessage", {"text": f"📅 {today:%d.%m.%Y}\nНа этом пока всё."})
+            if code:
+                print(f"Telegram отклонил завершающее сообщение: код {code}", flush=True)
+        except TelegramResponseUnknown:
+            print("Telegram не подтвердил завершающее сообщение.", flush=True)
+    status = f"Опубликовано карточек: {published}." if selection or recovered else "Новых карточек нет."
+    if uncertain:
+        status += f" Спорных пропущено: {uncertain}."
+    if rejected:
+        status += f" Отклонено: {rejected}."
+    if stopped:
+        status += " " + stopped
+    print(status, flush=True)
     if button_message:
-        status = f"Опубликовано карточек: {len(selection)}." if selection else "Новых карточек нет."
         now = datetime.now(timezone(timedelta(hours=3)))
         update_button(button_message, f"{now:%d.%m %H:%M} МСК · {status}")
+    if stopped:
+        raise SystemExit(stopped)
 
 
 if __name__ == "__main__":
