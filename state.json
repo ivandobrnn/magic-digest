@@ -6522,7 +6522,8 @@
       "url": "https://brickandmortarmagic.com/products/phantom-by-ms-magic-world-magic",
       "image": "https://brickandmortarmagic.com/cdn/shop/files/80768-full.png?v=1785597052&width=1200",
       "video": "",
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-25",
+      "published": 115
     },
     "nebula infinitum playing cards": {
       "title": "Nebula Infinitum Playing Cards",
@@ -7878,9 +7879,5 @@
     "https://magiccastle.com.sg/products/animal-appearance-panda-by-jc-magic-ms-magic": "animal appearance panda",
     "https://magiccastle.com.sg/products/harry-potter-the-boy-who-lived-jigsaw-puzzle-by-theory11": "harry potter the boy who lived jigsaw puzzle"
   },
-  "last_issue": "2026-12-25",
-  "pending": {
-    "key": "phantom",
-    "date": "2026-12-25"
-  }
+  "last_issue": "2026-12-25"
 }
