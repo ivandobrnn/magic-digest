@@ -6494,7 +6494,8 @@
       "url": "https://brickandmortarmagic.com/products/spider-pen-x-gimmicks-and-online-instructions-by-yigal-mesika-trick",
       "image": "https://brickandmortarmagic.com/cdn/shop/products/73606-full.png?v=1666900824&width=1200",
       "video": "",
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-25",
+      "published": 114
     },
     "three way forcing deck bicycle": {
       "title": "Three Way Forcing Deck Bicycle (Red)",
@@ -7877,9 +7878,5 @@
     "https://magiccastle.com.sg/products/animal-appearance-panda-by-jc-magic-ms-magic": "animal appearance panda",
     "https://magiccastle.com.sg/products/harry-potter-the-boy-who-lived-jigsaw-puzzle-by-theory11": "harry potter the boy who lived jigsaw puzzle"
   },
-  "last_issue": "2026-12-25",
-  "pending": {
-    "key": "spider pen x gimmicks and online instructions",
-    "date": "2026-12-25"
-  }
+  "last_issue": "2026-12-25"
 }
