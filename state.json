@@ -6456,7 +6456,8 @@
       "url": "https://www.tannens.com/products/tannens-gift-card",
       "image": "https://www.tannens.com/cdn/shop/files/tannens-gift-card_1200x1200.png?v=1764083718",
       "video": "",
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-25",
+      "published": 112
     },
     "bicycle special esp red playing cards plus 15 online effects": {
       "title": "Bicycle Special ESP Red Playing Cards (plus 15 Online Effects)",
@@ -7875,9 +7876,5 @@
     "https://magiccastle.com.sg/products/animal-appearance-panda-by-jc-magic-ms-magic": "animal appearance panda",
     "https://magiccastle.com.sg/products/harry-potter-the-boy-who-lived-jigsaw-puzzle-by-theory11": "harry potter the boy who lived jigsaw puzzle"
   },
-  "last_issue": "2026-12-25",
-  "pending": {
-    "key": "tannen s gift card",
-    "date": "2026-12-25"
-  }
+  "last_issue": "2026-12-25"
 }
