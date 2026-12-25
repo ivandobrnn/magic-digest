@@ -6446,7 +6446,8 @@
       "url": "https://alakazam.co.uk/products/oracle-bottle-by-n2g-and-magic-class",
       "image": "https://alakazam.co.uk/cdn/shop/files/81462-full.png?v=1798127206",
       "video": "https://vimeo.com/1257833403",
-      "first_seen": "2026-12-25"
+      "first_seen": "2026-12-25",
+      "published": 111
     },
     "tannen s gift card": {
       "title": "Tannen's Gift Card",
@@ -7874,9 +7875,5 @@
     "https://magiccastle.com.sg/products/animal-appearance-panda-by-jc-magic-ms-magic": "animal appearance panda",
     "https://magiccastle.com.sg/products/harry-potter-the-boy-who-lived-jigsaw-puzzle-by-theory11": "harry potter the boy who lived jigsaw puzzle"
   },
-  "last_issue": "2026-12-22",
-  "pending": {
-    "key": "oracle bottle",
-    "date": "2026-12-25"
-  }
+  "last_issue": "2026-12-25"
 }
