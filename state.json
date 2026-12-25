@@ -5745,7 +5745,8 @@
       "url": "https://www.iarvelmagic.com/products/postitpad",
       "image": "https://img-va.myshopline.com/image/store/1665279799887/-Post-It-2868.jpeg?w=1600&h=1600",
       "video": "",
-      "first_seen": "2026-12-22"
+      "first_seen": "2026-12-22",
+      "published": 117
     },
     "blank stickers for mystery box": {
       "title": "Blank Stickers For Mystery Box by IARVELMAGIC",
@@ -7880,9 +7881,5 @@
     "https://magiccastle.com.sg/products/animal-appearance-panda-by-jc-magic-ms-magic": "animal appearance panda",
     "https://magiccastle.com.sg/products/harry-potter-the-boy-who-lived-jigsaw-puzzle-by-theory11": "harry potter the boy who lived jigsaw puzzle"
   },
-  "last_issue": "2026-12-25",
-  "pending": {
-    "key": "post it pad",
-    "date": "2026-12-25"
-  }
+  "last_issue": "2026-12-25"
 }
