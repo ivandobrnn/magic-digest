@@ -6697,6 +6697,78 @@
       "image": "https://ssl.images-ssl-mars.com/29748/2026/06/09/b/8/b88af874d4a93ef5.jpg",
       "video": "https://www.youtube.com/watch?v=jvPmmJj1zGM",
       "first_seen": "2026-12-26"
+    },
+    "handy sound 3 0 coin sound": {
+      "title": "Handy Sound 3.0 (Coin Sound)",
+      "category": "Close-up и реквизит",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/handy-sound-3-0-coin-sound",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/79911-full.png?v=1768493434&width=1200",
+      "video": "",
+      "first_seen": "2026-12-27"
+    },
+    "new folding wand": {
+      "title": "New Folding Wand by TCC Presents (Faux Ivory)",
+      "category": "Close-up и реквизит",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/new-folding-wand-by-tcc-presents-faux-ivory",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/81015-full.png?v=1790867425&width=1200",
+      "video": "",
+      "first_seen": "2026-12-27"
+    },
+    "quiver plus": {
+      "title": "Quiver Plus by Kelvin Chow",
+      "category": "Close-up и реквизит",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/quiver-plus-by-kelvin-chow",
+      "image": "https://brickandmortarmagic.com/cdn/shop/products/72523-full.png?v=1651780852&width=1200",
+      "video": "",
+      "first_seen": "2026-12-27"
+    },
+    "bicycle serenity playing cards": {
+      "title": "Bicycle Serenity Playing Cards by EmilySleights",
+      "category": "Карточные фокусы",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/bicycle-serenity-playing-cards-by-emilysleights",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/80510-full.png?v=1779894611&width=1200",
+      "video": "",
+      "first_seen": "2026-12-27"
+    },
+    "starpoint 3 diamonds": {
+      "title": "Starpoint (3/Diamonds) by Mickael Chatelain",
+      "category": "Карточные фокусы",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/starpoint-3-diamonds-by-mickael-chatelain",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/79393-full.png?v=1767715827&width=1200",
+      "video": "",
+      "first_seen": "2026-12-27"
+    },
+    "oracle bottle n2g and magic class": {
+      "title": "Oracle Bottle | N2G and Magic Class",
+      "category": "Ментализм",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/oracle-bottle-n2g-and-magic-class",
+      "image": "https://secret-magic-store.de/cdn/shop/files/81462-full.png?crop=center&height=1200&v=1798126539&width=1200",
+      "video": "",
+      "first_seen": "2026-12-27"
+    },
+    "alchemist s chest large bond lee waylon ms magic": {
+      "title": "Alchemist's Chest (Large) | Bond Lee, Waylon, & MS Magic",
+      "category": "Close-up и реквизит",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/alchemists-chest-large-bond-lee-waylon-ms-magic",
+      "image": "https://secret-magic-store.de/cdn/shop/files/80538-full.png?crop=center&height=1200&v=1797964525&width=1200",
+      "video": "",
+      "first_seen": "2026-12-27"
+    },
+    "bigblindmedia presents white wedding john bannon": {
+      "title": "BIGBLINDMEDIA presents White Wedding | John Bannon",
+      "category": "Карточные фокусы",
+      "source": "Secret Magic Store",
+      "url": "https://secret-magic-store.de/products/bigblindmedia-presents-white-wedding-john-bannon",
+      "image": "https://secret-magic-store.de/cdn/shop/files/81679-full.png?crop=center&height=1200&v=1797957355&width=1200",
+      "video": "",
+      "first_seen": "2026-12-27"
     }
   },
   "urls": {
@@ -8024,7 +8096,25 @@
     "https://rpmagicshop.com/products/slate-tally-ho-limited-edition-playing-cards-by-kings-wild-project": "slate tally ho limited edition playing cards",
     "https://rpmagicshop.com/products/animal-appearance-shark-by-jc-magic-ms-magic": "animal appearance shark",
     "https://rpmagicshop.com/products/animal-appearance-panda-by-jc-magic-ms-magic": "animal appearance panda",
-    "https://rpmagicshop.com/products/harry-potter-the-boy-who-lived-jigsaw-puzzle-by-theory11": "harry potter the boy who lived jigsaw puzzle"
+    "https://rpmagicshop.com/products/harry-potter-the-boy-who-lived-jigsaw-puzzle-by-theory11": "harry potter the boy who lived jigsaw puzzle",
+    "https://brickandmortarmagic.com/products/handy-sound-3-0-coin-sound": "handy sound 3 0 coin sound",
+    "https://brickandmortarmagic.com/products/new-folding-wand-by-tcc-presents-faux-ivory": "new folding wand",
+    "https://brickandmortarmagic.com/products/quiver-plus-by-kelvin-chow": "quiver plus",
+    "https://brickandmortarmagic.com/products/stainless-steel-linking-rings-by-tcc-presents-rose-gold": "stainless steel linking rings",
+    "https://brickandmortarmagic.com/products/new-folding-wand-by-tcc-presents-red-sandlewood": "new folding wand",
+    "https://brickandmortarmagic.com/products/new-folding-wand-by-tcc-presents-ebony": "new folding wand",
+    "https://brickandmortarmagic.com/products/bicycle-serenity-playing-cards-by-emilysleights": "bicycle serenity playing cards",
+    "https://brickandmortarmagic.com/products/starpoint-3-diamonds-by-mickael-chatelain": "starpoint 3 diamonds",
+    "https://secret-magic-store.de/products/oracle-bottle-n2g-and-magic-class": "oracle bottle n2g and magic class",
+    "https://secret-magic-store.de/products/scabbard-panda": "scabbard panda",
+    "https://secret-magic-store.de/products/scabbard-amber": "scabbard amber",
+    "https://secret-magic-store.de/products/alchemists-chest-large-bond-lee-waylon-ms-magic": "alchemist s chest large bond lee waylon ms magic",
+    "https://secret-magic-store.de/products/bigblindmedia-presents-white-wedding-john-bannon": "bigblindmedia presents white wedding john bannon",
+    "https://shop.52kards.com/products/oracle-bottle": "oracle bottle",
+    "https://shop.52kards.com/products/pitata-master-acaan": "pitata master acaan",
+    "https://shop.52kards.com/products/time-traveler": "time traveler",
+    "https://shop.52kards.com/products/the-ickle-pickle-nickel-2-0": "the ickle pickle nickel 2 0",
+    "https://shop.52kards.com/products/harry-potter-the-boy-who-lived-jigsaw-puzzle": "harry potter the boy who lived jigsaw puzzle"
   },
   "last_issue": "2026-12-25"
 }
