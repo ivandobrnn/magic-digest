@@ -6616,7 +6616,8 @@
       "url": "https://brickandmortarmagic.com/products/cardivances-by-alejandro-guillier",
       "image": "https://brickandmortarmagic.com/cdn/shop/files/80999-full.png?v=1787065845&width=1200",
       "video": "",
-      "first_seen": "2026-12-26"
+      "first_seen": "2026-12-26",
+      "published": 125
     },
     "card college volume 1": {
       "title": "Card College Volume 1 by Roberto Giobbi - Book",
@@ -8281,9 +8282,5 @@
     "https://alternateworldsmagic.com/products/rabbit-appearance-large-by-bond-lee-ms-magic-jc-magic": "rabbit appearance large",
     "https://alternateworldsmagic.com/products/scabbard-walnut": "scabbard walnut"
   },
-  "last_issue": "2026-12-28",
-  "pending": {
-    "key": "cardivances",
-    "date": "2026-12-28"
-  }
+  "last_issue": "2026-12-28"
 }
