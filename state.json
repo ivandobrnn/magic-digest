@@ -6797,7 +6797,8 @@
       "url": "https://brickandmortarmagic.com/products/cups-balls-by-vincenzo-di-fatta-trick",
       "image": "https://brickandmortarmagic.com/cdn/shop/products/cups_balls_difatta-full.png?v=1621400033&width=1200",
       "video": "",
-      "first_seen": "2026-12-28"
+      "first_seen": "2026-12-28",
+      "published": 121
     },
     "amvicious": {
       "title": "amVicious (Red) by Victor Zatko",
@@ -8277,9 +8278,5 @@
     "https://alternateworldsmagic.com/products/rabbit-appearance-large-by-bond-lee-ms-magic-jc-magic": "rabbit appearance large",
     "https://alternateworldsmagic.com/products/scabbard-walnut": "scabbard walnut"
   },
-  "last_issue": "2026-12-28",
-  "pending": {
-    "key": "cups balls",
-    "date": "2026-12-28"
-  }
+  "last_issue": "2026-12-28"
 }
