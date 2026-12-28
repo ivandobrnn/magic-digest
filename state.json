@@ -6787,7 +6787,8 @@
       "url": "https://www.tannens.com/products/artful-mentalism-of-bob-cassid",
       "image": "https://www.tannens.com/cdn/shop/files/artful-mentalism-of-bob-cassidy_1200x1200.jpg?v=1798475853",
       "video": "",
-      "first_seen": "2026-12-28"
+      "first_seen": "2026-12-28",
+      "published": 120
     },
     "cups balls": {
       "title": "Cups & Balls by Vincenzo Di Fatta - Trick",
@@ -8276,9 +8277,5 @@
     "https://alternateworldsmagic.com/products/rabbit-appearance-large-by-bond-lee-ms-magic-jc-magic": "rabbit appearance large",
     "https://alternateworldsmagic.com/products/scabbard-walnut": "scabbard walnut"
   },
-  "last_issue": "2026-12-28",
-  "pending": {
-    "key": "the artful mentalism of bob cassidy 2 volume set",
-    "date": "2026-12-28"
-  }
+  "last_issue": "2026-12-28"
 }
