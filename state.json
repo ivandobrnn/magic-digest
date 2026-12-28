@@ -6777,7 +6777,8 @@
       "url": "https://alakazam.co.uk/products/cash-out-red-by-marco-markiewicz",
       "image": "https://alakazam.co.uk/cdn/shop/files/81511-full.png?v=1798472786",
       "video": "https://vimeo.com/1258355495",
-      "first_seen": "2026-12-28"
+      "first_seen": "2026-12-28",
+      "published": 119
     },
     "the artful mentalism of bob cassidy 2 volume set": {
       "title": "The Artful Mentalism of Bob Cassidy (2 Volume Set)",
@@ -8275,9 +8276,5 @@
     "https://alternateworldsmagic.com/products/rabbit-appearance-large-by-bond-lee-ms-magic-jc-magic": "rabbit appearance large",
     "https://alternateworldsmagic.com/products/scabbard-walnut": "scabbard walnut"
   },
-  "last_issue": "2026-12-25",
-  "pending": {
-    "key": "cash out",
-    "date": "2026-12-28"
-  }
+  "last_issue": "2026-12-28"
 }
