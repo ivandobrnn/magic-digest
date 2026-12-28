@@ -5773,7 +5773,8 @@
       "url": "https://www.iarvelmagic.com/products/メリコム",
       "image": "https://img-va.myshopline.com/image/store/1665279799887/1YBG.jpeg?w=800&h=800",
       "video": "",
-      "first_seen": "2026-12-22"
+      "first_seen": "2026-12-22",
+      "published": 124
     },
     "roughing balm v2 strong edition": {
       "title": "Roughing Balm V2 Strong Edition by Neo Inception",
@@ -8280,9 +8281,5 @@
     "https://alternateworldsmagic.com/products/rabbit-appearance-large-by-bond-lee-ms-magic-jc-magic": "rabbit appearance large",
     "https://alternateworldsmagic.com/products/scabbard-walnut": "scabbard walnut"
   },
-  "last_issue": "2026-12-28",
-  "pending": {
-    "key": "メリコム",
-    "date": "2026-12-28"
-  }
+  "last_issue": "2026-12-28"
 }
