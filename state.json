@@ -6696,7 +6696,8 @@
       "url": "https://www.52magic.com/Phantom-Reel-p2154984.html",
       "image": "https://ssl.images-ssl-mars.com/29748/2026/06/09/b/8/b88af874d4a93ef5.jpg",
       "video": "https://www.youtube.com/watch?v=jvPmmJj1zGM",
-      "first_seen": "2026-12-26"
+      "first_seen": "2026-12-26",
+      "published": 123
     },
     "handy sound 3 0 coin sound": {
       "title": "Handy Sound 3.0 (Coin Sound)",
@@ -8279,9 +8280,5 @@
     "https://alternateworldsmagic.com/products/rabbit-appearance-large-by-bond-lee-ms-magic-jc-magic": "rabbit appearance large",
     "https://alternateworldsmagic.com/products/scabbard-walnut": "scabbard walnut"
   },
-  "last_issue": "2026-12-28",
-  "pending": {
-    "key": "phantom reel",
-    "date": "2026-12-28"
-  }
+  "last_issue": "2026-12-28"
 }
