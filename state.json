@@ -7271,7 +7271,8 @@
       "url": "https://brickandmortarmagic.com/products/mnemonica-by-juan-tamariz-book",
       "image": "https://brickandmortarmagic.com/cdn/shop/products/mnemonica-full.jpg?v=1597933180&width=1200",
       "video": "",
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "published": 128
     },
     "cherries stamp for double cross": {
       "title": "Cherries Stamp for Double Cross By Magic Smith X Magic Dream",
@@ -8785,9 +8786,5 @@
     "https://brickandmortarmagic.com/products/unlimi-tea-pound-by-gustavo-raley": "unlimi tea pound",
     "https://brickandmortarmagic.com/products/the-dark-knight-premium-jigsaw-puzzle-by-theory11": "the dark knight premium jigsaw puzzle"
   },
-  "last_issue": "2026-12-31",
-  "pending": {
-    "key": "mnemonica",
-    "date": "2026-12-31"
-  }
+  "last_issue": "2026-12-31"
 }
