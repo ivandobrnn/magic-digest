@@ -7253,6 +7253,69 @@
       "image": "https://www.aprendemagia.cl/cdn/shop/files/Gemini_Generated_Image_ds8eydds8eydds8e.png?v=1780002701",
       "video": "",
       "first_seen": "2026-12-30"
+    },
+    "the dark knight premium jigsaw puzzle": {
+      "title": "The Dark Knight Premium Jigsaw Puzzle by theory11",
+      "category": "Close-up и реквизит",
+      "source": "Alakazam Magic",
+      "url": "https://alakazam.co.uk/products/the-dark-knight-premium-jigsaw-puzzle-by-theory11",
+      "image": "https://alakazam.co.uk/cdn/shop/files/81618-full.png?v=1798664993",
+      "video": "https://vimeo.com/1258801739",
+      "first_seen": "2026-12-31"
+    },
+    "mnemonica": {
+      "title": "Mnemonica by Juan Tamariz - Book",
+      "category": "Обучающие материалы",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/mnemonica-by-juan-tamariz-book",
+      "image": "https://brickandmortarmagic.com/cdn/shop/products/mnemonica-full.jpg?v=1597933180&width=1200",
+      "video": "",
+      "first_seen": "2026-12-31"
+    },
+    "cherries stamp for double cross": {
+      "title": "Cherries Stamp for Double Cross By Magic Smith X Magic Dream",
+      "category": "Close-up и реквизит",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/cherries-stamp-for-double-cross-by-magic-smith-x-magic-dream",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/78641-full.png?v=1745680244&width=1200",
+      "video": "",
+      "first_seen": "2026-12-31"
+    },
+    "mental photography deck bicycle": {
+      "title": "Mental Photography Deck Bicycle (Red)",
+      "category": "Карточные фокусы",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/mental-photo-deck-bicycle-red",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/40328-full.png?v=1794422509&width=1200",
+      "video": "",
+      "first_seen": "2026-12-31"
+    },
+    "labyrinth": {
+      "title": "Labyrinth by Dave Loosley & TCC Magic",
+      "category": "Close-up и реквизит",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/labyrinth-by-dave-loosley-tcc-magic",
+      "image": "https://brickandmortarmagic.com/cdn/shop/files/81043-full.png?v=1786029022&width=1200",
+      "video": "",
+      "first_seen": "2026-12-31"
+    },
+    "notorious gambling frog green playing cards": {
+      "title": "Notorious Gambling Frog (Green) Playing Cards by Stockholm17",
+      "category": "Карточные фокусы",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/notorious-gambling-frog-green-playing-cards-by-stockholm17",
+      "image": "https://brickandmortarmagic.com/cdn/shop/products/72246-full.png?v=1649188842&width=1200",
+      "video": "",
+      "first_seen": "2026-12-31"
+    },
+    "rd regular cube": {
+      "title": "RD Regular Cube by Henry Harrius",
+      "category": "Close-up и реквизит",
+      "source": "J&B Magic",
+      "url": "https://brickandmortarmagic.com/products/rd-regular-cube-by-henry-harrius",
+      "image": "https://brickandmortarmagic.com/cdn/shop/products/61263-full.png?v=1619632024&width=1200",
+      "video": "",
+      "first_seen": "2026-12-31"
     }
   },
   "urls": {
@@ -8705,7 +8768,21 @@
     "https://stevensmagic.com/products/catch-red-by-marco-markiewicz": "catch",
     "https://stevensmagic.com/products/catch-blue-by-marco-markiewicz": "catch",
     "https://stevensmagic.com/products/modern-manual-of-magic-by-saymon": "modern manual of magic",
-    "https://www.aprendemagia.cl/products/flik-la-carta-perforada-imposible": "flik la carta perforada imposible"
+    "https://www.aprendemagia.cl/products/flik-la-carta-perforada-imposible": "flik la carta perforada imposible",
+    "https://alakazam.co.uk/products/the-dark-knight-premium-jigsaw-puzzle-by-theory11": "the dark knight premium jigsaw puzzle",
+    "https://alakazam.co.uk/products/pitata-signed-card-frame": "pitata signed card frame",
+    "https://magicshop.co.uk/products/the-dark-knight-premium-jigsaw-puzzle-by-theory11": "the dark knight premium jigsaw puzzle",
+    "https://magicshop.co.uk/products/pitata-signed-card-frame": "pitata signed card frame",
+    "https://brickandmortarmagic.com/products/mnemonica-by-juan-tamariz-book": "mnemonica",
+    "https://brickandmortarmagic.com/products/home-alone-jigsaw-puzzle-by-theory11": "home alone jigsaw puzzle",
+    "https://brickandmortarmagic.com/products/cherries-stamp-for-double-cross-by-magic-smith-x-magic-dream": "cherries stamp for double cross",
+    "https://brickandmortarmagic.com/products/pitata-signed-card-frame": "pitata signed card frame",
+    "https://brickandmortarmagic.com/products/mental-photo-deck-bicycle-red": "mental photography deck bicycle",
+    "https://brickandmortarmagic.com/products/labyrinth-by-dave-loosley-tcc-magic": "labyrinth",
+    "https://brickandmortarmagic.com/products/notorious-gambling-frog-green-playing-cards-by-stockholm17": "notorious gambling frog green playing cards",
+    "https://brickandmortarmagic.com/products/rd-regular-cube-by-henry-harrius": "rd regular cube",
+    "https://brickandmortarmagic.com/products/unlimi-tea-pound-by-gustavo-raley": "unlimi tea pound",
+    "https://brickandmortarmagic.com/products/the-dark-knight-premium-jigsaw-puzzle-by-theory11": "the dark knight premium jigsaw puzzle"
   },
   "last_issue": "2026-12-28"
 }
