@@ -7243,7 +7243,8 @@
       "url": "https://stevensmagic.com/products/especially-for-you-two-edc-effects-from-neal-scryer-and-lloyd-auerbach-download-1",
       "image": "https://stevensmagic.com/cdn/shop/files/ScryerLoydDownload_1200x1200.png?v=1789431894",
       "video": "",
-      "first_seen": "2026-12-30"
+      "first_seen": "2026-12-30",
+      "published": 130
     },
     "flik la carta perforada imposible": {
       "title": "FLIK – La Carta Perforada Imposible",
@@ -8787,9 +8788,5 @@
     "https://brickandmortarmagic.com/products/unlimi-tea-pound-by-gustavo-raley": "unlimi tea pound",
     "https://brickandmortarmagic.com/products/the-dark-knight-premium-jigsaw-puzzle-by-theory11": "the dark knight premium jigsaw puzzle"
   },
-  "last_issue": "2026-12-31",
-  "pending": {
-    "key": "especially for you two edc effects from neal scryer and lloyd auerbach download",
-    "date": "2026-12-31"
-  }
+  "last_issue": "2026-12-31"
 }
