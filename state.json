@@ -7290,7 +7290,8 @@
       "url": "https://brickandmortarmagic.com/products/mental-photo-deck-bicycle-red",
       "image": "https://brickandmortarmagic.com/cdn/shop/files/40328-full.png?v=1794422509&width=1200",
       "video": "",
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "published": 129
     },
     "labyrinth": {
       "title": "Labyrinth by Dave Loosley & TCC Magic",
@@ -8786,9 +8787,5 @@
     "https://brickandmortarmagic.com/products/unlimi-tea-pound-by-gustavo-raley": "unlimi tea pound",
     "https://brickandmortarmagic.com/products/the-dark-knight-premium-jigsaw-puzzle-by-theory11": "the dark knight premium jigsaw puzzle"
   },
-  "last_issue": "2026-12-31",
-  "pending": {
-    "key": "mental photography deck bicycle",
-    "date": "2026-12-31"
-  }
+  "last_issue": "2026-12-31"
 }
