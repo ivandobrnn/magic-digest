@@ -7283,7 +7283,8 @@
       "url": "https://brickandmortarmagic.com/products/cherries-stamp-for-double-cross-by-magic-smith-x-magic-dream",
       "image": "https://brickandmortarmagic.com/cdn/shop/files/78641-full.png?v=1745680244&width=1200",
       "video": "",
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "published": 132
     },
     "mental photography deck bicycle": {
       "title": "Mental Photography Deck Bicycle (Red)",
@@ -8789,9 +8790,5 @@
     "https://brickandmortarmagic.com/products/unlimi-tea-pound-by-gustavo-raley": "unlimi tea pound",
     "https://brickandmortarmagic.com/products/the-dark-knight-premium-jigsaw-puzzle-by-theory11": "the dark knight premium jigsaw puzzle"
   },
-  "last_issue": "2026-12-31",
-  "pending": {
-    "key": "cherries stamp for double cross",
-    "date": "2026-12-31"
-  }
+  "last_issue": "2026-12-31"
 }
