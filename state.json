@@ -7303,7 +7303,8 @@
       "url": "https://brickandmortarmagic.com/products/labyrinth-by-dave-loosley-tcc-magic",
       "image": "https://brickandmortarmagic.com/cdn/shop/files/81043-full.png?v=1786029022&width=1200",
       "video": "",
-      "first_seen": "2026-12-31"
+      "first_seen": "2026-12-31",
+      "published": 133
     },
     "notorious gambling frog green playing cards": {
       "title": "Notorious Gambling Frog (Green) Playing Cards by Stockholm17",
@@ -8790,9 +8791,5 @@
     "https://brickandmortarmagic.com/products/unlimi-tea-pound-by-gustavo-raley": "unlimi tea pound",
     "https://brickandmortarmagic.com/products/the-dark-knight-premium-jigsaw-puzzle-by-theory11": "the dark knight premium jigsaw puzzle"
   },
-  "last_issue": "2026-12-31",
-  "pending": {
-    "key": "labyrinth",
-    "date": "2026-12-31"
-  }
+  "last_issue": "2026-12-31"
 }
